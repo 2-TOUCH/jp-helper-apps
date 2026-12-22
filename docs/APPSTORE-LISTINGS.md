@@ -392,6 +392,22 @@ no network calls except StoreKit, all processing on device.
 
 ---
 
+## 12. テレプロンプター 原稿 - Teleprompter
+
+- Bundle ID: `com.twotouch.teleprompter`
+- IAP: `com.twotouch.teleprompter.pro`
+- App Store name: `テレプロンプター 原稿`
+- Subtitle: `声に合わせて原稿が進むテレプロンプター`
+- Keywords: `テレプロンプター,プロンプター,カンペ,原稿,読み上げ,台本,自動スクロール,音声認識,動画撮影,teleprompter,原稿用紙,配信`
+- Promotional text: `声に合わせて原稿が自動で進む、日本語のテレプロンプター。ミラー反転・セルフィー録画・速度モードもひとつに。`
+- Description (JP): see `docs/metadata.json` (app `6850613345`)
+- English: Japanese teleprompter with voice-follow scrolling (SFSpeechRecognizer ja-JP), speed mode, mirror/invert, margins, font sizing, selfie camera recording, tap focus/exposure + lock, mic meter, script library with TXT/RTF/PDF import and card sections.
+- Screenshot 1 text overlay: `テレプロンプター 原稿`
+- Review notes: On-device speech recognition, front-camera recording, Photos add-only. No login, no network.
+- Suggested price: ¥2,000 ($12.99) — 買い切り Pro で音声追従・セルフィー録画・複数原稿を解放
+
+---
+
 ## Shared screenshot checklist (each app)
 
 1. Shot 1 — exact search phrase large (`PDF パスワード 解除`, `PDF ページ 削除`, `グリーンノイズ`, `webp JPG 変換`) with the main action visible.

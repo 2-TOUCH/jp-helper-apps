@@ -14,6 +14,7 @@ Tiny iOS 17 SwiftUI apps for Japanese App Store keyword gaps (first batch 2026-1
 | `PhotoDateFix` | 写真 日付 修正 | JP: 2 apps, both 0 ratings | PHPicker + ImageIO EXIF + Photos add |
 | `ImageMirror` | 画像 左右反転 | JP: 0 apps | UIGraphicsImageRenderer flip → PNG |
 | `PixelRuler` | ピクセル 定規 | JP: 0 apps | SwiftUI Canvas ruler + caliper |
+| `Teleprompter` | テレプロンプター 原稿 | JP: leader 1,180 ratings vs US 12k+ | Speech-follow scroll, selfie record, mirror |
 
 Each app is one keyword named exactly after the search phrase; first screen shows
 that phrase as a large title (Steve Young method: name + first screenshot).

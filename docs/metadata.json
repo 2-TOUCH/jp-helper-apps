@@ -86,5 +86,13 @@
     "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
     "copyright": "2026 Ulysses Morgan",
     "notes": "Pure SwiftUI Canvas + DragGesture + UIPasteboard; no network calls, no login."
+  },
+  "6850613345": {
+    "promotionalText": "声に合わせて原稿が自動で進む、日本語のテレプロンプター。ミラー反転・セルフィー録画・速度モードもひとつに。",
+    "description": "声に合わせて、原稿が自動で進むテレプロンプター。\n原稿を読むだけで、話す速さに合わせてテキストがスクロールします。動画撮影でも、講演でも、練習でも。\n\n■ できること\n・音声追従（VoiceTrack）：話す速さに合わせて原稿が自動スクロール。話すのをやめると止まり、原稿から外れても待機します\n・速度モード：決まった速さで連続スクロール（速度は自由に調整）\n・ミラー反転：左右・上下の反転で、テレプロンプターのガラス越しにも対応\n・左右の余白を調整して、視線の移動を軽減\n・文字サイズ・行間・中央揃えを自由に設定\n・セルフィー録画：フロントカメラに映しながら原稿を重ねて動画を録画し、写真に保存\n・タップでフォーカスと露出を合わせ、フォーカス・露出の固定も可能\n・マイクメーター：声の音量に合わせてメーターが反応\n・原稿のライブラリ：作成・編集・削除、カード（セクション）で前後に移動\n・TXT／RTF／PDFの原稿を取り込み（PDFはテキストを抽出）\n・オフラインで動作、原稿は端末内に保存\n\n■ こんなときに\n・YouTubeやSNSの動画撮影で、カメラ目線のまま話したいとき\n・講演・発表・配信の原稿を読み上げたいとき\n・人前で話す練習をしたいとき\n\n■ ご注意\n・音声追従は日本語の音声認識を使用します。\n・原稿は端末内にのみ保存され、外部に送信されません。\n\n■ 料金\n無料でお試しいただけます。音声追従・セルフィー録画・複数原稿の保存にはPro（App内課金・買い切り）が必要です。",
+    "keywords": "テレプロンプター,プロンプター,カンペ,原稿,読み上げ,台本,自動スクロール,音声認識,動画撮影,teleprompter,原稿用紙,配信",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "On-device speech recognition (SFSpeechRecognizer ja-JP, requiresOnDeviceRecognition when available), AVCaptureSession front-camera recording, PHPhotoLibrary addOnly. No login, no network calls, scripts stored locally."
   }
 }
