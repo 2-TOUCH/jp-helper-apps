@@ -113,6 +113,22 @@ schemes:
       config: Debug
     archive:
       config: Release
+  ZenKakuHankaku:
+    build:
+      targets:
+        ZenKakuHankaku: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+  TempoMeasure:
+    build:
+      targets:
+        TempoMeasure: all
+    run:
+      config: Debug
+    archive:
+      config: Release
 
 targets:
   PDFPassUnlock:
@@ -312,3 +328,35 @@ targets:
         INFOPLIST_KEY_NSMicrophoneUsageDescription: "音声追従（声に合わせたスクロール）と動画の録音に使用します。"
         INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: "音声追従（声に合わせたスクロール）のために音声認識を使用します。"
         INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "録画した動画を写真ライブラリに保存するために使用します。"
+
+  ZenKakuHankaku:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/ZenKakuHankaku
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.zenkakuhankaku
+        PRODUCT_NAME: ZenKakuHankaku
+        INFOPLIST_KEY_CFBundleDisplayName: "全角 半角 変換"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+
+  TempoMeasure:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/TempoMeasure
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.tempomeasure
+        PRODUCT_NAME: TempoMeasure
+        INFOPLIST_KEY_CFBundleDisplayName: "曲 テンポ 測定"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.music

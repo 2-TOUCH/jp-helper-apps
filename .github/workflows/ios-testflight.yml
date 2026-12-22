@@ -45,7 +45,7 @@ jobs:
       - name: Compile check (all 4 targets, no signing)
         run: |
           set -o pipefail
-          for S in PDFPassUnlock PDFPageRemover GreenNoise WebPToJPG JPEGToPDF PDFRotate PDFPageNumbers PDFBlackWhite PhotoDateFix ImageMirror PixelRuler Teleprompter; do
+          for S in PDFPassUnlock PDFPageRemover GreenNoise WebPToJPG JPEGToPDF PDFRotate PDFPageNumbers PDFBlackWhite PhotoDateFix ImageMirror PixelRuler Teleprompter ZenKakuHankaku TempoMeasure; do
             echo "::group::compile $S"
             xcodebuild build \
               -project JPHelperApps.xcodeproj \
@@ -82,7 +82,7 @@ jobs:
           </dict>
           </plist>
           EOF
-          for S in PDFPassUnlock PDFPageRemover GreenNoise WebPToJPG JPEGToPDF PDFRotate PDFPageNumbers PDFBlackWhite PhotoDateFix ImageMirror PixelRuler Teleprompter; do
+          for S in PDFPassUnlock PDFPageRemover GreenNoise WebPToJPG JPEGToPDF PDFRotate PDFPageNumbers PDFBlackWhite PhotoDateFix ImageMirror PixelRuler Teleprompter ZenKakuHankaku TempoMeasure; do
             echo "::group::archive+upload $S"
             xcodebuild archive \
               -project JPHelperApps.xcodeproj \

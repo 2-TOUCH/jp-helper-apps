@@ -1,0 +1,99 @@
+﻿ 1/63 τö╗σâÅ µûçσ¡ù σàÑπéî -> score 10 (crowded) matched=14 max=112170 adjacentTop=579026
+ 2/63 τö╗σâÅ τ╡ÉσÉê -> score 13 (crowded) matched=19 max=796 adjacentTop=269761
+ 3/63 Φ¿╝µÿÄσåÖτ£ƒ Σ╜£µêÉ -> score 10 (crowded) matched=15 max=20968 adjacentTop=395203
+ 4/63 τö╗σâÅ ΘÇÅΘüÄ -> score 30 (crowded) matched=5 max=2865 adjacentTop=579026
+ 5/63 τö╗σâÅ πü╝πüïπüù -> score 56 (worth probing) matched=5 max=11 adjacentTop=855615
+ 6/63 σåÖτ£ƒ τ╕ªµ¿¬ σ¢₧Φ╗ó -> score 95 (hot) matched=0 max=0 adjacentTop=448
+ 7/63 τö╗σâÅ σ¢₧Φ╗ó -> score 69 (worth probing) matched=3 max=3 adjacentTop=855533
+ 8/63 τö╗σâÅ τ╕«σ░Å -> score 22 (crowded) matched=8 max=11319 adjacentTop=23341
+ 9/63 σ«ƒσ»╕ σì░σê╖ -> score 36 (crowded) matched=16 max=6 adjacentTop=422
+10/63 σïòτö╗ πâêπâ¬πâƒπâ│πé░ -> score 46 (thin) matched=3 max=334 adjacentTop=855533
+11/63 σïòτö╗ σ¢₧Φ╗ó -> score 38 (crowded) matched=5 max=334 adjacentTop=855533
+12/63 σïòτö╗ τäíΘƒ│ -> score 69 (worth probing) matched=3 max=3 adjacentTop=855615
+13/63 σïòτö╗ σ¡ùσ╣ò -> score 10 (crowded) matched=19 max=9329 adjacentTop=855615
+14/63 σïòτö╗ GIF σñëµÅ¢ -> score 47 (thin) matched=12 max=8 adjacentTop=213047
+15/63 MOV MP4 σñëµÅ¢ -> score 43 (thin) matched=7 max=80 adjacentTop=16526
+16/63 σïòτö╗ τ╕ªµ¿¬ σñëµÅ¢ -> score 76 (hot) matched=1 max=2 adjacentTop=64
+17/63 σæ¿µ│óµò░ τÖ║τöƒ -> score 29 (crowded) matched=7 max=191 adjacentTop=136
+18/63 Θƒ│σú░ ΘÇƒσ║ª -> score 73 (hot) matched=1 max=59 adjacentTop=33563
+19/63 τ¥ÇΣ┐íΘƒ│ Σ╜£µêÉ -> score 10 (crowded) matched=24 max=186320 adjacentTop=30823
+20/63 σè╣µ₧£Θƒ│ Σ╜£µêÉ -> score 60 (worth probing) matched=1 max=302 adjacentTop=855615
+21/63 µ¢▓ πâåπâ│πâ¥ µ╕¼σ«Ü -> score 98 (hot) matched=0 max=0 adjacentTop=1270
+22/63 PDF πé¿πé»πé╗πâ½ σñëµÅ¢ -> score 61 (worth probing) matched=4 max=1 adjacentTop=323414
+23/63 PDF πâ»πâ╝πâë σñëµÅ¢ -> score 79 (hot) matched=2 max=0 adjacentTop=110724
+24/63 PDF τö╗σâÅ σñëµÅ¢ -> score 10 (crowded) matched=28 max=2714 adjacentTop=323414
+25/63 ΘáÿσÅÄµ¢╕ Φ¬¡πü┐σÅûπéè -> score 56 (worth probing) matched=5 max=34 adjacentTop=462086
+26/63 σÉìσê║ Φ¬¡πü┐σÅûπéè -> score 61 (worth probing) matched=4 max=5 adjacentTop=323414
+27/63 µëïµ¢╕πüì µûçσ¡ù Φ¬ìΦ¡ÿ -> score 53 (thin) matched=7 max=3 adjacentTop=18296
+28/63 σ▒Ñµ¡┤µ¢╕ Σ╜£µêÉ -> score 10 (crowded) matched=25 max=34862 adjacentTop=267844
+29/63 πâåπé¡πé╣πâê σ╖«σêå -> score 58 (worth probing) matched=4 max=0 adjacentTop=6
+30/63 CSV τ╖¿Θ¢å -> score 87 (hot) matched=1 max=0 adjacentTop=377841
+31/63 σë▓πéèσïÿ Φ¿êτ«ù -> score 10 (crowded) matched=16 max=1626 adjacentTop=75607
+32/63 µ╢êΦ▓╗τ¿Ä Φ¿êτ«ù -> score 10 (crowded) matched=19 max=6218 adjacentTop=101322
+33/63 σìÿΣ╜ì σñëµÅ¢ -> score 18 (crowded) matched=37 max=493 adjacentTop=22443
+34/63 µùÑµò░ Φ¿êτ«ù -> score 10 (crowded) matched=25 max=4423 adjacentTop=29043
+35/63 σ╣┤Θ╜ó Φ¿êτ«ù -> score 18 (crowded) matched=19 max=370 adjacentTop=101677
+36/63 σû╢µÑ¡µùÑ Φ¿êτ«ù -> score 59 (worth probing) matched=4 max=3 adjacentTop=1512
+37/63 σê⌐τ¢èτÄç Φ¿êτ«ù -> score 53 (thin) matched=8 max=1 adjacentTop=641529
+38/63 σë▓σÉê Φ¿êτ«ù -> score 43 (thin) matched=6 max=89 adjacentTop=22443
+39/63 µûçσ¡ùµò░ πé½πéªπâ│πâê -> score 10 (crowded) matched=29 max=23502 adjacentTop=180680
+40/63 σà¿ΦºÆ σìèΦºÆ σñëµÅ¢ -> score 98 (hot) matched=0 max=0 adjacentTop=2302
+41/63 τ¿ÄΦ╛╝ τ¿Äµè£ -> score 51 (thin) matched=8 max=10 adjacentTop=8200
+42/63 Σ╣▒µò░ τöƒµêÉ -> score 19 (crowded) matched=18 max=178 adjacentTop=781
+43/63 πâæπé╣πâ»πâ╝πâë τöƒµêÉ -> score 16 (crowded) matched=12 max=9071 adjacentTop=91120
+44/63 Φì╖τë⌐ ΘçìΘçÅ -> score 80 (hot) matched=1 max=0 adjacentTop=6
+45/63 µùàΦíî µîüπüíτë⌐ πâ¬πé╣πâê -> score 18 (crowded) matched=39 max=379 adjacentTop=62048
+46/63 µÖéσ╖« Φ¿êτ«ù -> score 42 (thin) matched=10 max=12 adjacentTop=536552
+47/63 µ╡╖σñû σìÿΣ╜ì σñëµÅ¢ -> score 83 (hot) matched=1 max=6 adjacentTop=30703
+48/63 πé│πâ╝πâÆπâ╝ µ»öτÄç -> score 46 (thin) matched=6 max=1 adjacentTop=14
+49/63 τáéτ│û σñºπüòπüÿ -> score 93 (hot) matched=0 max=0 adjacentTop=41
+50/63 τéèΘú» µ░┤ΘçÅ -> score 92 (hot) matched=0 max=0 adjacentTop=0
+51/63 πâæπé╣πé┐ Φî╣πüºµÖéΘûô -> score 93 (hot) matched=0 max=0 adjacentTop=1
+52/63 τ¥íτ£á Φ¿ÿΘî▓ -> score 10 (crowded) matched=17 max=12912 adjacentTop=222398
+53/63 µ░┤σêå µæéσÅû -> score 16 (crowded) matched=9 max=2537 adjacentTop=10492
+54/63 ΦíÇσ£º Φ¿ÿΘî▓ -> score 10 (crowded) matched=26 max=2437 adjacentTop=218362
+55/63 σ║ºπéèπüÖπüÄ πâ¬πâ₧πéñπâ│πâÇπâ╝ -> score 49 (thin) matched=4 max=11 adjacentTop=8
+56/63 Φ¿êτ«ù πâëπâ¬πâ½ -> score 10 (crowded) matched=34 max=12914 adjacentTop=47050
+57/63 µÖéΦ¿ê Φ¬¡πü┐µû╣ -> score 18 (crowded) matched=14 max=341 adjacentTop=45160
+58/63 µ╝óσ¡ù τ╖┤τ┐Æ -> score 10 (crowded) matched=30 max=10717 adjacentTop=149433
+59/63 Σ╣¥Σ╣¥ τ╖┤τ┐Æ -> score 41 (thin) matched=13 max=5 adjacentTop=16638
+60/63 Φ½ïµ▒éµ¢╕ Σ╜£µêÉ -> score 8 (crowded) matched=40 max=15248 adjacentTop=3043
+61/63 Φªïτ⌐ìµ¢╕ Σ╜£µêÉ -> score 18 (crowded) matched=27 max=409 adjacentTop=15241
+62/63 ΘçìΦñç σåÖτ£ƒ σëèΘÖñ -> score 24 (crowded) matched=26 max=189 adjacentTop=30095
+63/63 πé½πâ⌐πâ╝πâöπââπé½πâ╝ -> score 36 (crowded) matched=24 max=17 adjacentTop=270485
+\n=== ranked ===
+ 98 hot           µ¢▓ πâåπâ│πâ¥ µ╕¼σ«Ü         matched=0 max=0 | top: none
+ 98 hot           σà¿ΦºÆ σìèΦºÆ σñëµÅ¢         matched=0 max=0 | top: none
+ 95 hot           σåÖτ£ƒ τ╕ªµ¿¬ σ¢₧Φ╗ó         matched=0 max=0 | top: none
+ 93 hot           τáéτ│û σñºπüòπüÿ           matched=0 max=0 | top: none
+ 93 hot           πâæπé╣πé┐ Φî╣πüºµÖéΘûô         matched=0 max=0 | top: none
+ 92 hot           τéèΘú» µ░┤ΘçÅ            matched=0 max=0 | top: none
+ 87 hot           CSV τ╖¿Θ¢å           matched=1 max=0 | top: CSVπé¿πâçπéúπé┐ - Φí¿πü«τ╖¿Θ¢åπâ╗µñ£τ┤ó(0)
+ 83 hot           µ╡╖σñû σìÿΣ╜ì σñëµÅ¢         matched=1 max=6 | top: ΘçìπüòσìÿΣ╜ìσñëµÅ¢πâäπâ╝πâ½ | µ╡╖σñûµùàΦíîΣ╛┐σê⌐πéóπâùπâ¬(6)
+ 80 hot           Φì╖τë⌐ ΘçìΘçÅ            matched=1 max=0 | top: PackWeight∩╝ÜΦì╖τë⌐ΘçìΘçÅµÄ¿σ«Ü(0)
+ 79 hot           PDF πâ»πâ╝πâë σñëµÅ¢       matched=2 max=0 2nd=0 | top: PDFσñëµÅ¢∩╝Üπâ»πâ╝πâëπâ╗πé¿πé»πé╗πâ½πâ╗πâæπâ»πâ¥πâ╗JPG(0) ; PDFπéÆWordπü½σñëµÅ¢ - πâ»πâ╝πâëπâ╗PDFσñëµÅ¢πâ╗πé¬πâòπâ⌐πéñπâ│(0)
+ 76 hot           σïòτö╗ τ╕ªµ¿¬ σñëµÅ¢         matched=1 max=2 | top: StarCrop - σïòτö╗ σêçπéèµè£πüì τ╕ªµ¿¬σñëµÅ¢(2)
+ 73 hot           Θƒ│σú░ ΘÇƒσ║ª            matched=1 max=59 | top: σïòτö╗ΘÇåσåìτöƒ - ΘÇƒσ║ªΦ¬┐µò┤&Θƒ│σú░πâ¬πâÉπâ╝πé╣(59)
+ 69 worth probing τö╗σâÅ σ¢₧Φ╗ó            matched=3 max=3 2nd=1 | top: AIπüºτö╗σâÅπéÆσ¢₧Φ╗ó - Image Rotation(3) ; τö╗σâÅσ¢₧Φ╗óπâäπâ╝πâ½ - σÉæπüìπéÆΣ╕Çτ₧¼πüºΣ┐«µ¡úπÇéΣ╕Çµï¼σ¢₧Φ╗óπüºµÖéτƒ¡σ«ƒτÅ╛(1) ; Image Rotator - τö╗σâÅΣ╕Çµï¼σ¢₧Φ╗óπéóπâùπâ¬(1)
+ 69 worth probing σïòτö╗ τäíΘƒ│            matched=3 max=3 2nd=0 | top: KakuCut∩╝ÜΦç¬σïòσ¡ùσ╣òπâ╗τäíΘƒ│πé½πââπâêπâ╗σïòτö╗τ╖¿Θ¢å(3) ; τäíΘƒ│πé½πâíπâ⌐ Sotto -πâƒπâÑπâ╝πâêπüºΘ½ÿτö╗Φ│¬πü¬σåÖτ£ƒπü¿σïòτö╗πü«µÆ«σ╜▒(0) ; τäíΘƒ│πé½πâíπâ⌐ Sotto Pro-πâƒπâÑπâ╝πâêπüºσåÖτ£ƒπâ╗σïòτö╗µÆ«σ╜▒(0)
+ 61 worth probing PDF πé¿πé»πé╗πâ½ σñëµÅ¢      matched=4 max=1 2nd=1 | top: PDF σñëµÅ¢ πé¿πé»πé╗πâ½Φí¿: Tablora(1) ; PDF to Excel σñëµÅ¢ - Φí¿πéÆπé¿πé»πé╗πâ½πü½(1) ; πé¿πé»πé╗πâ½ πüïπéë pdf πü╕ σñëµÅ¢(0)
+ 61 worth probing σÉìσê║ Φ¬¡πü┐σÅûπéè          matched=4 max=5 2nd=1 | top: πé½πâ╝πâëπé╣πé¡πâúπâ│ ΓÇô σÉìσê║Φ¬¡πü┐σÅûπéèπéóπâùπâ¬(5) ; σÉìσê║πü░πüô - σÉìσê║τ«íτÉåπâ╗σÉìσê║πé╣πé¡πâúπâ│πâ╗Φ¬¡πü┐σÅûπéè(1) ; ShotMeishi σÉìσê║Φ¬¡πü┐σÅûπéèπâ╗ΘÇúτ╡íσàêτÖ╗Θî▓(0)
+ 60 worth probing σè╣µ₧£Θƒ│ Σ╜£µêÉ           matched=1 max=302 | top: Θƒ│µÑ╜τ╖¿Θ¢åπÇÇπé½πé╣πé┐πâáµ¢▓πÇüπâôπâ╝πâêπÇüσè╣µ₧£Θƒ│πü¬πü⌐πéÆΣ╜£µêÉ(302)
+ 59 worth probing σû╢µÑ¡µùÑ Φ¿êτ«ù           matched=4 max=3 2nd=1 | top: πüéπü¿Σ╜òµùÑΣ╜òσêåΣ╜òτºÆ∩╝ƒσû╢µÑ¡µùÑπüºΦ¿êτ«ùπüºπüìπéïπé½πéªπâ│πâêπâÇπéªπâ│πéóπâùπâ¬(3) ; σû╢µÑ¡µùÑΦ¿êτ«ù(1) ; σû╢µÑ¡µùÑΦ¿êτ«ù τ¿╝σâìµùÑµò░ τ╖áσêçΘÇåτ«ù σ╣│µùÑτÑ¥µùÑ µ£ƒΘûô τ┤ìµ£ƒ τ╡îΘüÄ(0)
+ 58 worth probing πâåπé¡πé╣πâê σ╖«σêå          matched=4 max=0 2nd=0 | top: Compare Text: πâåπé¡πé╣πâêµ»öΦ╝âπâ╗σ╖«σêå(0) ; πâåπé¡πé╣πâêµ»öΦ╝â - σ╖«σêåπâüπéºπââπé½πâ╝(0) ; πâåπé¡πé╣πâêµ»öΦ╝âπâ╗σ╖«σêåπâüπéºπââπé»πâ╗πé│πâ╝πâëπâ╗πâ₧πâ╝πé╕(0)
+ 56 worth probing τö╗σâÅ πü╝πüïπüù           matched=5 max=11 2nd=5 | top: πü╝πüïπüùσåÖτ£ƒσçªτÉåπüèπéêπü│πâóπé╢πéñπé»πâòπéúπâ½πé┐πÇüτö╗σâÅπü╝πüïπüù(11) ; πü╝πüïπüù σèáσ╖ÑπÇéΦâîµÖ»πü╝πüïπüùπÇéτö╗σâÅπü╝πüïπüùπÇéσåÖτ£ƒπü╝πüïπüÖ(5) ; σåÖτ£ƒπü«ΦâîµÖ»πéÆπü╝πüïπüÖ τö╗σâÅπü╝πüïπüùσèáσ╖Ñ(4)
+ 56 worth probing ΘáÿσÅÄµ¢╕ Φ¬¡πü┐σÅûπéè         matched=5 max=34 2nd=20 | top: πâ¼πââπâö πâ¼πé╖πâ╝πâêΦ¬¡πü┐σÅûπéè τ╡îΦ▓╗τ▓╛τ«ùπâ╗ΘáÿσÅÄµ¢╕Excelσîû(34) ; πâæπé╖πâúπâ¼πé╖ - πâ¼πé╖πâ╝πâêπâ╗ΘáÿσÅÄµ¢╕Φ¬¡πü┐σÅûπéèσ«╢Φ¿êτ░┐(20) ; Reshito - πâ¼πé╖πâ╝πâêπâ╗ΘáÿσÅÄµ¢╕πéÆAIπüºΦ¬¡πü┐σÅûπéè(1)
+ 53 thin          σê⌐τ¢èτÄç Φ¿êτ«ù           matched=8 max=1 2nd=0 | top: σÄƒΣ╛íπâ╗σê⌐τ¢èτÄçΦ¿êτ«ùµ⌐ƒ πüèσ║ùπü«σæ│µû╣(1) ; σê⌐τ¢èτÄçΦ¿êτ«ùµ⌐ƒ Pro(0) ; σÄƒΣ╛íτÄçσê⌐τ¢èτÄç-Σ╛íµá╝Φ¿êτ«ùπéóπâùπâ¬(0)
+ 53 thin          µëïµ¢╕πüì µûçσ¡ù Φ¬ìΦ¡ÿ        matched=7 max=3 2nd=1 | top: µÆ«πüúπüªπâíπâó - σåÖτ£ƒπâíπâóπâ╗µëïµ¢╕πüìπâíπâóπâ╗µûçσ¡ùΦ¬ìΦ¡ÿ(3) ; µëïµ¢╕πüìµûçσ¡ùΦ¬ìΦ¡ÿ OCR πé╣πé¡πâúπâè(1) ; πâåπé¡πé╣πâêπâöπââπé½πâ╝ - σåÖτ£ƒπüïπéëµûçσ¡ùΦ╡╖πüôπüùπâ╗µëïµ¢╕πüìµûçσ¡ùΦ¬ìΦ¡ÿ(1)
+ 51 thin          τ¿ÄΦ╛╝ τ¿Äµè£            matched=8 max=10 2nd=0 | top: πüïπéôπüƒπéôτ¿ÄΦ╛╝Φ¿êτ«ùµ⌐ƒ - τ¿Äµè£Σ╛íµá╝πéÆσàÑσè¢πüÖπéïπüáπüæπüºτ░íσìÿπü½τ¿ÄΦ╛╝Σ╛íµá╝πéÆΦ¿êτ«ùπüºπüìπéïπé╖πâ│πâùπâ½πü¬πéóπâùπâ¬(10) ; τ¿ÄΦ╛╝πü┐τ¿Äµè£πüìΦ¿êτ«ùπéóπâùπâ¬πÇÇµ╢êΦ▓╗τ¿ÄΦ¿êτ«ù(0) ; TaxIt : µ╢êΦ▓╗τ¿ÄΦ¿êτ«ùµ⌐ƒ - τ¿ÄΦ╛╝πâ╗τ¿Äµè£πü«τ┤áµù⌐πüäΦ¿êτ«ù(0)
+ 49 thin          σ║ºπéèπüÖπüÄ πâ¬πâ₧πéñπâ│πâÇπâ╝      matched=4 max=11 2nd=3 | top: ΘüïσïòΦú£τ╡ªπâ¬πâ₧πéñπâ│πâÇπâ╝ - σ║ºπéèπüÖπüÄΘÿ▓µ¡óπü«Θ¼╝Φ╗ìµ¢╣(11) ; σ║ºπéèπüÖπüÄΘÿ▓µ¡óπé┐πéñπâ₧πâ╝ πÇ£Σ╝æµå⌐πâ¬πâ₧πéñπâ│πâÇπâ╝πÇ£(3) ; Unsit∩╝Üσ║ºπéèπüÖπüÄΘÿ▓µ¡óπâ¬πâ₧πéñπâ│πâÇπâ╝(0)
+\nwrote C:\Projects\jp-helper-apps\docs\idea-probe-2026-12-23.json
+\n=== short list ===
+- µ¢▓ πâåπâ│πâ¥ µ╕¼σ«Ü (98)
+- σà¿ΦºÆ σìèΦºÆ σñëµÅ¢ (98)
+- σåÖτ£ƒ τ╕ªµ¿¬ σ¢₧Φ╗ó (95)
+- τáéτ│û σñºπüòπüÿ (93)
+- πâæπé╣πé┐ Φî╣πüºµÖéΘûô (93)
+- τéèΘú» µ░┤ΘçÅ (92)
+- CSV τ╖¿Θ¢å (87)
+- µ╡╖σñû σìÿΣ╜ì σñëµÅ¢ (83)
