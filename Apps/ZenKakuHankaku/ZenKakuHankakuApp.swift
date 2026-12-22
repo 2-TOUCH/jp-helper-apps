@@ -33,8 +33,9 @@ struct ZenKakuView: View {
     @State private var statusMessage: String?
 
     private var output: String {
-        let transform: StringTransform = mode == 0 ? .fullwidthToHalfwidth : .halfwidthToFullwidth
-        return input.applyingTransform(transform, reverse: false) ?? input
+        // Apple ships the Fullwidth-Halfwidth transform; the inverse halfwidth ->
+        // fullwidth direction is the same transform applied in reverse.
+        input.applyingTransform(.fullwidthToHalfwidth, reverse: mode == 1) ?? input
     }
 
     var body: some View {
