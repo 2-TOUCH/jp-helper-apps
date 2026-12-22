@@ -218,7 +218,7 @@ struct PhotoDateFixView: View {
     private func datedJPEG(from image: UIImage, stamp: String) -> Data? {
         guard let cg = image.cgImage else { return nil }
         let data = NSMutableData()
-        guard let dest = CGImageDestinationCreateWithData(data, UTType.jpeg.identifier as CFString, 1, nil) else {
+        guard let dest = CGImageDestinationCreateWithData(data as CFMutableData, UTType.jpeg.identifier as CFString, 1, nil) else {
             return nil
         }
         let props: [CFString: Any] = [

@@ -223,10 +223,9 @@ struct PageNumbersView: View {
     }
 
     private func previewImage(for page: PDFPage, doc: PDFDocument) -> UIImage {
-        guard let copy = PDFDocument(data: doc.dataRepresentation()) else {
-            return page.thumbnail(of: CGSize(width: 200, height: 280), for: .mediaBox)
-        }
-        guard let copyPage = copy.page(at: 0) else {
+        guard let original = doc.dataRepresentation(),
+              let copy = PDFDocument(data: original),
+              let copyPage = copy.page(at: 0) else {
             return page.thumbnail(of: CGSize(width: 200, height: 280), for: .mediaBox)
         }
         addNumber(numberText(index: 0, total: doc.pageCount), to: copyPage)
