@@ -408,6 +408,78 @@ no network calls except StoreKit, all processing on device.
 
 ---
 
+## 13. 全角 半角 変換 - ZenKakuHankaku
+
+- Bundle ID: `com.twotouch.zenkakuhankaku`
+- IAP: `com.twotouch.zenkakuhankaku.pro`
+- App Store name: `全角 半角 変換`
+- Subtitle: `全角と半角をワンタップで変換`
+- Keywords: `全角,半角,変換,全角半角,半角カナ,全角カナ,文字変換,英数字,記号,zenkaku,hankaku,convert`
+- Promotional text: `全角と半角をワンタップで変換。英数字・記号・カナに対応し、処理はすべて端末内で完結します。`
+- Description (JP):
+
+  全角と半角を、ワンタップで変換。
+  入力欄に文字を入れて「全角 → 半角」「半角 → 全角」を選ぶだけ。結果はコピー・共有して、そのまま使えます。
+
+  ■ できること
+  ・全角 → 半角、半角 → 全角の変換を切り替え
+  ・全角英数字・記号・スペース ↔ 半角英数字・記号・スペース
+  ・全角カナ ↔ 半角カナ（濁点・半濁点の合成にも対応）
+  ・貼り付け・コピー・共有・クリア
+  ・文字数の確認（変換前 → 変換後）
+  ・すべての処理を端末内で完結（アップロードなし）
+
+  ■ こんなときに
+  ・全角と半角が混ざった書類やフォームの文字を整えたいとき
+  ・古いシステムの半角カナを、読みやすい全角カナに直したいとき
+  ・入力条件に合わせて、半角英数字にそろえたいとき
+
+  ■ 料金
+  無料でお試しいただけます。2回目以降のコピー・共有にはPro（App内課金・買い切り）が必要です。
+
+- English: Full-width ↔ half-width converter for Japanese text (kana, alphanumerics, symbols, spaces). Live result, paste/copy/share.
+- Screenshot 1 text overlay: `全角 半角 変換`
+- Review notes: SwiftUI text transform via String.applyingTransform(.fullwidthToHalfwidth/.halfwidthToFullwidth); no network calls, no login.
+- Suggested price: ¥1,200 ($7.99)
+
+---
+
+## 14. 曲 テンポ 測定 - TempoMeasure
+
+- Bundle ID: `com.twotouch.tempomeasure`
+- IAP: `com.twotouch.tempomeasure.pro`
+- App Store name: `曲 テンポ 測定`
+- Subtitle: `タップで曲のテンポBPMを測定`
+- Keywords: `テンポ,BPM,測定,曲,タップ,メトロノーム,音楽,リズム,拍子,tempo,beat,tap`
+- Promotional text: `曲に合わせて一定の間隔でタップするだけ。手元でテンポ（BPM）を測れます。`
+- Description (JP):
+
+  曲のテンポを、タップで測定。
+  音楽に合わせて画面を一定の間隔でタップするだけで、テンポ（BPM）を表示します。楽器の練習にも、DJの選曲にも。
+
+  ■ できること
+  ・タップでテンポ（BPM）を測定（小数第1位まで表示）
+  ・平均間隔（秒）とタップ回数を表示
+  ・3秒以上間隔が空くと自動で最初から数え直し
+  ・測定結果を記録として保存（最新20件）
+  ・タップのたびに触覚フィードバック
+  ・すべての処理を端末内で完結（アップロードなし）
+
+  ■ こんなときに
+  ・好きな曲のテンポを調べたいとき
+  ・楽器の練習で、曲に合わせた速さを確認したいとき
+  ・DJや動画編集で、BPMの目安を知りたいとき
+
+  ■ 料金
+  無料でお試しいただけます。2回目以降の記録の保存にはPro（App内課金・買い切り）が必要です。
+
+- English: Tap-tempo BPM measurement tool. Tap along to a song; shows BPM (1 decimal), average interval, tap count; saves up to 20 results; haptic feedback.
+- Screenshot 1 text overlay: `曲 テンポ 測定`
+- Review notes: Pure SwiftUI tap timing + UIImpactFeedbackGenerator + local UserDefaults history; no network calls, no login.
+- Suggested price: ¥1,200 ($7.99)
+
+---
+
 ## Shared screenshot checklist (each app)
 
 1. Shot 1 — exact search phrase large (`PDF パスワード 解除`, `PDF ページ 削除`, `グリーンノイズ`, `webp JPG 変換`) with the main action visible.

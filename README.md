@@ -15,6 +15,8 @@ Tiny iOS 17 SwiftUI apps for Japanese App Store keyword gaps (first batch 2026-1
 | `ImageMirror` | 画像 左右反転 | JP: 0 apps | UIGraphicsImageRenderer flip → PNG |
 | `PixelRuler` | ピクセル 定規 | JP: 0 apps | SwiftUI Canvas ruler + caliper |
 | `Teleprompter` | テレプロンプター 原稿 | JP: leader 1,180 ratings vs US 12k+ | Speech-follow scroll, selfie record, mirror |
+| `ZenKakuHankaku` | 全角 半角 変換 | JP: 0 apps, adjacency 半角カナ入力 2,302 | Full/half-width text transform |
+| `TempoMeasure` | 曲 テンポ 測定 | JP: 0 apps, adjacency BPMメトロノーム 1,270 | Tap-tempo BPM measurement |
 
 Each app is one keyword named exactly after the search phrase; first screen shows
 that phrase as a large title (Steve Young method: name + first screenshot).
