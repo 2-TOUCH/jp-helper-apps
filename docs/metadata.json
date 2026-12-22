@@ -1,0 +1,42 @@
+{
+  "6850468765": {
+    "promotionalText": "自分が設定したパスワード付きPDFを、このアプリだけでロック解除して保存できます。ファイルは端末の外に出ません。",
+    "description": "PDFのパスワード解除を、アプリひとつで。\nパスワード付きのPDFを選び、パスワードを入力するだけで、ロックを解除して保存できるシンプルなツールです。\n\n■ できること\n・パスワード付きPDFのロック解除（パスワードを入力して解除）\n・解除したPDFをパスワードなしで保存\n・すべての処理を端末内で完結（アップロードなし）\n\n■ こんなときに\n・自分で設定したパスワードを忘れてしまった過去のPDFを開きたいとき\n・パスワード付きで送られてきた書類を、保存用に開きたいとき\n\n■ ご注意\n・解除できるのは、あなた自身がパスワードをご存じのPDFのみです。パスワードの推測や解析は行いません。\n・パスワードがわからないPDFは解除できません。\n\n■ 料金\n無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。",
+    "keywords": "PDF,パスワード,解除,ロック,暗号化,パスワード付き,保存,編集,pdf,unlock,password,protect",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "No login required. All processing is on-device. Unlock only works with the user's own password (PDFKit unlock); no cracking or network calls."
+  },
+  "6850468998": {
+    "promotionalText": "不要なページを削除し、順番を並び替えて、すっきりしたPDFに保存。処理はすべて端末内で完結します。",
+    "description": "PDFのページ削除と並び替えを、無駄なくひとつに。\nページのサムネイルを見ながら、不要なページを選んで削除。ドラッグで並び替えもできます。\n\n■ できること\n・ページのサムネイル表示\n・選んだページを一括削除\n・ドラッグでページを並び替え\n・編集したPDFを保存\n・すべての処理を端末内で完結（アップロードなし）\n\n■ こんなときに\n・ダウンロードしたPDFから不要なページを消したい\n・表紙や付録を外して、必要なページだけにしたい\n・ページの順番を整えてから送りたい\n\n■ 料金\n無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。",
+    "keywords": "PDF,ページ,削除,並び替え,整理,分割,削除アプリ,pdf,remove,delete,reorder,pages",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "No login required. PDFKit only; files stay on device. No network calls."
+  },
+  "6850469013": {
+    "promotionalText": "やわらかい中間帯のグリーンノイズを、アプリを閉じても再生し続けます。スリープタイマー付き。",
+    "description": "眠れない夜のための、グリーンノイズアプリ。\n低すぎず高すぎない「中間帯」のやわらかいノイズが、やさしく耳を包みます。\n\n■ できること\n・グリーンノイズの再生（バックグラウンド再生にも対応）\n・スリープタイマー（15分〜8時間）\n・音量スライダー\n・オフラインで動作\n\n■ こんなときに\n・寝つきが悪いとき\n・作業や読書に集中したいとき\n・周囲の音が気になるとき\n\n■ ご注意\n・音量は小さめからお試しください。\n・運転中は安全に配慮してください。\n・本アプリは医療機器ではありません。睡眠に関するお悩みは専門家にご相談ください。\n\n■ 料金\n無料でお試しいただけます。15分より長いスリープタイマーはPro（App内課金・買い切り）で解放されます。",
+    "keywords": "グリーンノイズ,睡眠,ノイズ,ホワイトノイズ,ブラウンノイズ,ピンクノイズ,安眠,快眠,green noise,sleep,noise,集中",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "Sound player only. No health/medical diagnosis or treatment claims. Background audio enabled (UIBackgroundModes audio). No login, no network calls."
+  },
+  "6850469061": {
+    "promotionalText": "WebP画像を選んで、JPGとして保存。ファイルは端末の外に出ず、処理はすべてオフラインで完結します。",
+    "description": "WebP画像を、iPhoneにやさしいJPGに変換。\nWebサイトから保存したWebP画像を選んで、JPGとして保存できるシンプルな変換ツールです。\n\n■ できること\n・WebP画像をJPGに変換（画質90%）\n・ファイルに保存して共有\n・プレビューで確認してから保存\n・すべての処理を端末内で完結（アップロードなし）\n\n■ こんなときに\n・WebP画像を、メール添付や書類で使いやすいJPGにしたいとき\n・SNSやWebから保存した画像を、写真アプリで扱いやすい形式にしたいとき\n\n■ 料金\n無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。",
+    "keywords": "webp,jpg,変換,画像,画像変換,jpeg,png,heic,コンバーター,convert,image,保存",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "Uses UIImage decode + jpegData(compressionQuality: 0.9). No network calls, no login."
+  },
+  "6850510767": {
+    "promotionalText": "JPEG画像を選んでまとめるだけで、PDFを一発作成。処理はすべて端末内で完結します。",
+    "description": "JPEG画像を、かんたんPDFに。\n複数のJPEG画像を選んで、順番どおりに1つのPDFへまとめるシンプルな変換ツールです。\n\n■ できること\n・複数のJPEG/PNG画像を1つのPDFに変換\n・画像の追加・削除・順番の確認\n・作成したPDFをファイルに保存\n・すべての処理を端末内で完結（アップロードなし）\n\n■ こんなときに\n・撮った写真やスクリーンショットを、1つのPDFにまとめて送りたいとき\n・レシートや書類のJPEGをPDFに変換したいとき\n\n■ 料金\n無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。",
+    "keywords": "JPEG,PDF,変換,JPG,画像,画像変換,pdf,jpeg,convert,image,保存,書類",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "PDFKit only (PDFPage(image:)); files stay on device. No network calls, no login."
+  }
+}
