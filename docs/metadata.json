@@ -38,5 +38,53 @@
     "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
     "copyright": "2026 Ulysses Morgan",
     "notes": "PDFKit only (PDFPage(image:)); files stay on device. No network calls, no login."
+  },
+  "6850542198": {
+    "promotionalText": "ページごとに90度ずつ回転して、PDFの向きをすっきり整えて保存。処理はすべて端末内で完結します。",
+    "description": "PDFの向きを、ページごとに回転して保存。\nPDFを選んで、ページごとに「右に90°」「左に90°」を押すだけ。全ページまとめて回転することもできます。\n\n■ できること\n・ページごとに90度ずつ回転\n・全ページをまとめて回転\n・回転したPDFをファイルに保存\n・すべての処理を端末内で完結（アップロードなし）\n\n■ こんなときに\n・スキャンしたPDFが横向きになっていて読みにくいとき\n・送られてきた書類の向きを直してから保存したいとき\n\n■ 料金\n無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。",
+    "keywords": "PDF,回転,向き,90度,横向き,縦向き,回転保存,pdf,rotate,rotation,ページ,編集",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "Uses PDFKit page.rotation and dataRepresentation(); no network calls, no login."
+  },
+  "6850542220": {
+    "promotionalText": "PDFの全ページに連番をまとめて追加。開始番号・形式・位置を選んで、そのまま保存できます。",
+    "description": "PDFにページ番号を、まとめて追加。\n開始番号、表示形式（1／1 / 5／- 1 -）、位置（下中央・下右・上右）を選んで、全ページに連番を付けます。\n\n■ できること\n・全ページに連番のページ番号を追加\n・開始番号を自由に設定\n・3種類の形式と3種類の位置から選択\n・1ページ目のイメージで仕上がりを確認\n・番号付きのPDFをファイルに保存（端末内で完結）\n\n■ こんなときに\n・配布する資料にページ番号を付けたいとき\n・印刷前に書類のページ番号を整えたいとき\n\n■ 料金\n無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。",
+    "keywords": "PDF,ページ番号,番号,ページ,連番,フォント,挿入,追加,pdf,page,numbers,番号付け",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "Uses PDFKit PDFAnnotation(.freeText); no network calls, no login."
+  },
+  "6850543314": {
+    "promotionalText": "カラーPDFを白黒（グレースケール）に変換。印刷代やインク代の節約に役立ちます。",
+    "description": "カラーPDFを、白黒（グレースケール）に変換。\nPDFを選んでボタンを押すだけで、全ページを白黒に変換したPDFを作成します。\n\n■ できること\n・カラーPDFを白黒（グレースケール）に変換\n・1ページ目のプレビューで仕上がりを確認\n・変換したPDFをファイルに保存\n・すべての処理を端末内で完結（アップロードなし）\n\n■ こんなときに\n・カラーの書類をモノクロ印刷して印刷代を節約したいとき\n・配布用に白黒のPDFを作りたいとき\n\n■ ご注意\n・白黒変換では元のテキスト選択や検索はできなくなります（画像ベースのPDFになります）。\n・パスワード付きPDFは先にロックを解除してからご利用ください。\n\n■ 料金\n無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。",
+    "keywords": "PDF,白黒,グレースケール,モノクロ,印刷,節約,変換,カラー,pdf,grayscale,monochrome,印刷用",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "Renders pages with PDFKit, desaturates via Core Image CIColorControls, rebuilds a PDF of images. No network calls, no login."
+  },
+  "6850543494": {
+    "promotionalText": "写真の撮影日（EXIF）をまとめて変更して、写真ライブラリに保存。処理はすべて端末内で完結します。",
+    "description": "写真の撮影日を、まとめて修正。\n写真を選んで新しい日付と時刻を指定するだけ。撮影日（EXIF）を書き換えた写真を、新しい写真としてライブラリに保存します。\n\n■ できること\n・複数の写真をまとめて選択\n・新しい日付と時刻を指定して撮影日を修正\n・修正後の写真を写真ライブラリに保存\n・すべての処理を端末内で完結（アップロードなし）\n\n■ こんなときに\n・古い写真の撮影日が間違っていて、並び順を直したいとき\n・別の日付として整理したい写真があるとき\n\n■ ご注意\n・修正後の写真は新しい写真として追加されます。元の写真はそのまま残ります。\n・写真ライブラリへの追加の許可が必要です。\n\n■ 料金\n無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。",
+    "keywords": "写真,日付,修正,撮影日,EXIF,変更,時刻,メタデータ,写真整理,photo,date,fix",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "Uses PHPickerViewController, ImageIO metadata, PHPhotoLibrary addOnly authorization (NSPhotoLibraryAddUsageDescription). No network calls, no login."
+  },
+  "6850543276": {
+    "promotionalText": "画像を左右（鏡）反転してPNGで保存。プレビューで確認してから保存できます。",
+    "description": "画像を左右（鏡）反転して保存。\n画像を選んで、「元の画像」と「左右反転」を見比べながら反転してPNGで保存できます。\n\n■ できること\n・画像を左右（鏡）反転\n・元の画像と反転後のプレビューを切り替えて確認\n・反転した画像をPNGで保存\n・すべての処理を端末内で完結（アップロードなし）\n\n■ こんなときに\n・自撮り写真や文字入りの画像の向きを直したいとき\n・デザインや素材画像を左右反転して使いたいとき\n\n■ 料金\n無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。",
+    "keywords": "画像,左右反転,反転,ミラー,鏡,反転画像,画像編集,png,image,mirror,flip,反転保存",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "UIGraphicsImageRenderer flip transform + pngData; no network calls, no login."
+  },
+  "6850543658": {
+    "promotionalText": "画面の上で2つのハンドルをドラッグするだけで、長さをピクセル単位で測定できる定規アプリ。",
+    "description": "画面の上の長さを、ピクセルで測れる定規。\n画面の上端と左端に px 目盛りの定規を表示。2つのハンドルをドラッグして、2点間の長さをピクセルとポイントで表示します。\n\n■ できること\n・画面の上端・左端に px 目盛りの定規を表示\n・2つのハンドルをドラッグして距離を測定\n・測定値をピクセル（px）とポイント（pt）で表示\n・測定値をワンタップでコピー\n\n■ こんなときに\n・スクリーンショットやUIのパーツのサイズを確認したいとき\n・画像の要素の大きさを画面上で測りたいとき\n\n■ 料金\n無料でお試しいただけます。コピー回数が2回目以降になる場合はPro（App内課金・買い切り）が必要です。",
+    "keywords": "ピクセル,定規,ものさし,測定,画面,サイズ,計測,px,ruler,pixel,measure,長さ",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "Pure SwiftUI Canvas + DragGesture + UIPasteboard; no network calls, no login."
   }
 }
