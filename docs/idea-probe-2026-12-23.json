@@ -1,0 +1,2794 @@
+{
+ "generatedAt": "2026-12-22T22:13:41.877Z",
+ "country": "jp",
+ "terms": 63,
+ "seconds": 65,
+ "rows": [
+  {
+   "phrase": "曲 テンポ 測定",
+   "score": 98,
+   "verdict": "hot",
+   "matched": 0,
+   "maxNamed": 0,
+   "second": null,
+   "topNamed": [],
+   "topAny": [
+    {
+     "name": "BPM測定&メトロノーム - Memonome",
+     "ratings": 1270,
+     "price": 0,
+     "seller": "Junya Iwanami",
+     "id": 1488937157
+    },
+    {
+     "name": "テンポ (音楽) 検出器 (BPM Detector)",
+     "ratings": 63,
+     "price": 0,
+     "seller": "Quentin Hayot",
+     "id": 1566588809
+    }
+   ],
+   "results": 26
+  },
+  {
+   "phrase": "全角 半角 変換",
+   "score": 98,
+   "verdict": "hot",
+   "matched": 0,
+   "maxNamed": 0,
+   "second": null,
+   "topNamed": [],
+   "topAny": [
+    {
+     "name": "半角カナ入力",
+     "ratings": 2302,
+     "price": 0,
+     "seller": "GREEN STUDIO, Inc.",
+     "id": 672641438
+    },
+    {
+     "name": "角度電卓",
+     "ratings": 219,
+     "price": 0,
+     "seller": "EIICHI KOMINE",
+     "id": 1116393725
+    }
+   ],
+   "results": 28
+  },
+  {
+   "phrase": "写真 縦横 回転",
+   "score": 95,
+   "verdict": "hot",
+   "matched": 0,
+   "maxNamed": 0,
+   "second": null,
+   "topNamed": [],
+   "topAny": [
+    {
+     "name": "PicGizmo - リサイズ & HEICからJPG変換",
+     "ratings": 448,
+     "price": 0,
+     "seller": "REAFO CO., LTD.",
+     "id": 1065838233
+    },
+    {
+     "name": "RFV - 自撮りやダンスを反転するアプリ",
+     "ratings": 251,
+     "price": 0,
+     "seller": "REAFO CO., LTD.",
+     "id": 1038299582
+    }
+   ],
+   "results": 18
+  },
+  {
+   "phrase": "砂糖 大さじ",
+   "score": 93,
+   "verdict": "hot",
+   "matched": 0,
+   "maxNamed": 0,
+   "second": null,
+   "topNamed": [],
+   "topAny": [
+    {
+     "name": "大さじグラム - 分量変換・代用・レシピ計算",
+     "ratings": 41,
+     "price": 0,
+     "seller": "Masahiro Tamamura",
+     "id": 1526418275
+    },
+    {
+     "name": "SaltMate - 塩分と調味料の量を計算",
+     "ratings": 3,
+     "price": 0,
+     "seller": "So Nomiyama",
+     "id": 6468156357
+    }
+   ],
+   "results": 8
+  },
+  {
+   "phrase": "パスタ 茹で時間",
+   "score": 93,
+   "verdict": "hot",
+   "matched": 0,
+   "maxNamed": 0,
+   "second": null,
+   "topNamed": [],
+   "topAny": [
+    {
+     "name": "ゆでタイマー",
+     "ratings": 1,
+     "price": 0,
+     "seller": "Tom App Works",
+     "id": 6759542683
+    },
+    {
+     "name": "Geusaie：パスタ調理タイマー",
+     "ratings": 0,
+     "price": 0,
+     "seller": "hyunho lee",
+     "id": 6793473149
+    }
+   ],
+   "results": 5
+  },
+  {
+   "phrase": "炊飯 水量",
+   "score": 92,
+   "verdict": "hot",
+   "matched": 0,
+   "maxNamed": 0,
+   "second": null,
+   "topNamed": [],
+   "topAny": [],
+   "results": 0
+  },
+  {
+   "phrase": "CSV 編集",
+   "score": 87,
+   "verdict": "hot",
+   "matched": 1,
+   "maxNamed": 0,
+   "second": null,
+   "topNamed": [
+    {
+     "name": "CSVエディタ - 表の編集・検索",
+     "ratings": 0,
+     "price": 150,
+     "seller": "SMART BIT, K.K.",
+     "id": 6789433326
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Google スプレッドシート",
+     "ratings": 377841,
+     "price": 0,
+     "seller": "Google LLC",
+     "id": 842849113
+    },
+    {
+     "name": "Microsoft Power BI",
+     "ratings": 5591,
+     "price": 0,
+     "seller": "Microsoft Corporation",
+     "id": 929738808
+    }
+   ],
+   "results": 47
+  },
+  {
+   "phrase": "海外 単位 変換",
+   "score": 83,
+   "verdict": "hot",
+   "matched": 1,
+   "maxNamed": 6,
+   "second": null,
+   "topNamed": [
+    {
+     "name": "重さ単位変換ツール | 海外旅行便利アプリ",
+     "ratings": 6,
+     "price": 0,
+     "seller": "Kenji Sugimoto",
+     "id": 981130481
+    }
+   ],
+   "topAny": [
+    {
+     "name": "英語翻訳機-英文翻訳と英語勉強翻訳辞書",
+     "ratings": 30703,
+     "price": 0,
+     "seller": "Shanghai Baowu Network Technology Co., Ltd.",
+     "id": 1455452760
+    },
+    {
+     "name": "旅行用-通貨両替電卓",
+     "ratings": 27725,
+     "price": 0,
+     "seller": "KENTA OKAMURA",
+     "id": 768021031
+    }
+   ],
+   "results": 41
+  },
+  {
+   "phrase": "荷物 重量",
+   "score": 80,
+   "verdict": "hot",
+   "matched": 1,
+   "maxNamed": 0,
+   "second": null,
+   "topNamed": [
+    {
+     "name": "PackWeight：荷物重量推定",
+     "ratings": 0,
+     "price": 0,
+     "seller": "Phuc Pham",
+     "id": 6772210244
+    }
+   ],
+   "topAny": [
+    {
+     "name": "デジタルスケール & 精密はかり AI計量グラム",
+     "ratings": 6,
+     "price": 0,
+     "seller": "Yusuf Onder",
+     "id": 6749189765
+    },
+    {
+     "name": "写真で重さ計算",
+     "ratings": 5,
+     "price": 0,
+     "seller": "Nicolas Gustavo Melian",
+     "id": 6749349352
+    }
+   ],
+   "results": 33
+  },
+  {
+   "phrase": "PDF ワード 変換",
+   "score": 79,
+   "verdict": "hot",
+   "matched": 2,
+   "maxNamed": 0,
+   "second": 0,
+   "topNamed": [
+    {
+     "name": "PDF変換：ワード・エクセル・パワポ・JPG",
+     "ratings": 0,
+     "price": 0,
+     "seller": "TechCreative Lab LLC",
+     "id": 6821452835
+    },
+    {
+     "name": "PDFをWordに変換 - ワード・PDF変換・オフライン",
+     "ratings": 0,
+     "price": 0,
+     "seller": "Artyom Nikitin",
+     "id": 6821202389
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Adobe Acrobat Reader：PDFの編集と変換",
+     "ratings": 110724,
+     "price": 0,
+     "seller": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
+     "id": 469337564
+    },
+    {
+     "name": "CamScanner- スキャン、PDF 変換、翻訳 カメラ",
+     "ratings": 78053,
+     "price": 0,
+     "seller": "INTSIG Information Co., Ltd",
+     "id": 388627783
+    }
+   ],
+   "results": 44
+  },
+  {
+   "phrase": "動画 縦横 変換",
+   "score": 76,
+   "verdict": "hot",
+   "matched": 1,
+   "maxNamed": 2,
+   "second": null,
+   "topNamed": [
+    {
+     "name": "StarCrop - 動画 切り抜き 縦横変換",
+     "ratings": 2,
+     "price": 0,
+     "seller": "Masato Asai",
+     "id": 6762492889
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Video Rotate & Flip - HD",
+     "ratings": 64,
+     "price": 300,
+     "seller": "Francis Bonnin",
+     "id": 554533692
+    },
+    {
+     "name": "VideoFit – 縦型動画 9:16",
+     "ratings": 3,
+     "price": 0,
+     "seller": "kohei yamane",
+     "id": 6758032253
+    }
+   ],
+   "results": 19
+  },
+  {
+   "phrase": "音声 速度",
+   "score": 73,
+   "verdict": "hot",
+   "matched": 1,
+   "maxNamed": 59,
+   "second": null,
+   "topNamed": [
+    {
+     "name": "動画逆再生 - 速度調整&音声リバース",
+     "ratings": 59,
+     "price": 0,
+     "seller": "Haruki Sugaya",
+     "id": 6502032511
+    }
+   ],
+   "topAny": [
+    {
+     "name": "動画モザイク　ぼかし加工 & モザイク加工",
+     "ratings": 33563,
+     "price": 0,
+     "seller": "GIGABUBBLE INC.",
+     "id": 1185459031
+    },
+    {
+     "name": "ImgPlay - GIF作成、GIF変換、メーカー",
+     "ratings": 29223,
+     "price": 0,
+     "seller": "ImgBase, Inc.",
+     "id": 989843523
+    }
+   ],
+   "results": 49
+  },
+  {
+   "phrase": "画像 回転",
+   "score": 69,
+   "verdict": "worth probing",
+   "matched": 3,
+   "maxNamed": 3,
+   "second": 1,
+   "topNamed": [
+    {
+     "name": "AIで画像を回転 - Image Rotation",
+     "ratings": 3,
+     "price": 0,
+     "seller": "SALT Inc.",
+     "id": 6736385027
+    },
+    {
+     "name": "画像回転ツール - 向きを一瞬で修正。一括回転で時短実現",
+     "ratings": 1,
+     "price": 0,
+     "seller": "seiya iwaki",
+     "id": 6754210727
+    },
+    {
+     "name": "Image Rotator - 画像一括回転アプリ",
+     "ratings": 1,
+     "price": 0,
+     "seller": "Koji Watanabe",
+     "id": 6752116625
+    }
+   ],
+   "topAny": [
+    {
+     "name": "InShot - 動画編集＆写真加工アプリ",
+     "ratings": 855533,
+     "price": 0,
+     "seller": "SHANTANU PTE. LTD.",
+     "id": 997362197
+    },
+    {
+     "name": "動画編集 Perfect Video",
+     "ratings": 14167,
+     "price": 0,
+     "seller": "Beijing Perfect Frame Technology Co., Ltd",
+     "id": 633335631
+    }
+   ],
+   "results": 47
+  },
+  {
+   "phrase": "動画 無音",
+   "score": 69,
+   "verdict": "worth probing",
+   "matched": 3,
+   "maxNamed": 3,
+   "second": 0,
+   "topNamed": [
+    {
+     "name": "KakuCut：自動字幕・無音カット・動画編集",
+     "ratings": 3,
+     "price": 0,
+     "seller": "CHUN CHENG LIU",
+     "id": 6811591634
+    },
+    {
+     "name": "無音カメラ Sotto -ミュートで高画質な写真と動画の撮影",
+     "ratings": 0,
+     "price": 0,
+     "seller": "YUKI UMEDA",
+     "id": 6840657400
+    },
+    {
+     "name": "無音カメラ Sotto Pro-ミュートで写真・動画撮影",
+     "ratings": 0,
+     "price": 300,
+     "seller": "YUKI UMEDA",
+     "id": 6844548637
+    }
+   ],
+   "topAny": [
+    {
+     "name": "InShot - 動画編集＆写真加工アプリ",
+     "ratings": 855615,
+     "price": 0,
+     "seller": "SHANTANU PTE. LTD.",
+     "id": 997362197
+    },
+    {
+     "name": "Canva(キャンバ): 画像・動画編集 & AIデザイン",
+     "ratings": 579026,
+     "price": 0,
+     "seller": "Canva Pty Ltd",
+     "id": 897446215
+    }
+   ],
+   "results": 44
+  },
+  {
+   "phrase": "PDF エクセル 変換",
+   "score": 61,
+   "verdict": "worth probing",
+   "matched": 4,
+   "maxNamed": 1,
+   "second": 1,
+   "topNamed": [
+    {
+     "name": "PDF 変換 エクセル表: Tablora",
+     "ratings": 1,
+     "price": 0,
+     "seller": "Volkan Gunay",
+     "id": 6815233478
+    },
+    {
+     "name": "PDF to Excel 変換 - 表をエクセルに",
+     "ratings": 1,
+     "price": 0,
+     "seller": "Paresh Shiyal",
+     "id": 6767879758
+    },
+    {
+     "name": "エクセル から pdf へ 変換",
+     "ratings": 0,
+     "price": 0,
+     "seller": "Mugenyi Henry",
+     "id": 6755692550
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Adobe Scan: OCR付PDFスキャナーアプリ",
+     "ratings": 323414,
+     "price": 0,
+     "seller": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
+     "id": 1199564834
+    },
+    {
+     "name": "Adobe Acrobat Reader：PDFの編集と変換",
+     "ratings": 110724,
+     "price": 0,
+     "seller": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
+     "id": 469337564
+    }
+   ],
+   "results": 46
+  },
+  {
+   "phrase": "名刺 読み取り",
+   "score": 61,
+   "verdict": "worth probing",
+   "matched": 4,
+   "maxNamed": 5,
+   "second": 1,
+   "topNamed": [
+    {
+     "name": "カードスキャン – 名刺読み取りアプリ",
+     "ratings": 5,
+     "price": 0,
+     "seller": "BEAM PTE LTD",
+     "id": 6754628185
+    },
+    {
+     "name": "名刺ばこ - 名刺管理・名刺スキャン・読み取り",
+     "ratings": 1,
+     "price": 0,
+     "seller": "TERUHA",
+     "id": 6821955283
+    },
+    {
+     "name": "ShotMeishi 名刺読み取り・連絡先登録",
+     "ratings": 0,
+     "price": 0,
+     "seller": "Masayuki Ueda",
+     "id": 6816619773
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Adobe Scan: OCR付PDFスキャナーアプリ",
+     "ratings": 323414,
+     "price": 0,
+     "seller": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
+     "id": 1199564834
+    },
+    {
+     "name": "Easy-PhotoPrint Editor",
+     "ratings": 60854,
+     "price": 0,
+     "seller": "Canon Inc.",
+     "id": 1352161037
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "効果音 作成",
+   "score": 60,
+   "verdict": "worth probing",
+   "matched": 1,
+   "maxNamed": 302,
+   "second": null,
+   "topNamed": [
+    {
+     "name": "音楽編集　カスタム曲、ビート、効果音などを作成",
+     "ratings": 302,
+     "price": 0,
+     "seller": "Whistle Studios LLC",
+     "id": 1213313896
+    }
+   ],
+   "topAny": [
+    {
+     "name": "InShot - 動画編集＆写真加工アプリ",
+     "ratings": 855615,
+     "price": 0,
+     "seller": "SHANTANU PTE. LTD.",
+     "id": 997362197
+    },
+    {
+     "name": "dヒッツ-音楽聴き放題（サブスク）のミュージックアプリ",
+     "ratings": 170007,
+     "price": 0,
+     "seller": "NTT DOCOMO, INC.",
+     "id": 712135594
+    }
+   ],
+   "results": 50
+  },
+  {
+   "phrase": "営業日 計算",
+   "score": 59,
+   "verdict": "worth probing",
+   "matched": 4,
+   "maxNamed": 3,
+   "second": 1,
+   "topNamed": [
+    {
+     "name": "あと何日何分何秒？営業日で計算できるカウントダウンアプリ",
+     "ratings": 3,
+     "price": 0,
+     "seller": "KENICHI YAMAMOTO",
+     "id": 6747471383
+    },
+    {
+     "name": "営業日計算",
+     "ratings": 1,
+     "price": 0,
+     "seller": "Takumi Yuasa",
+     "id": 1637202892
+    },
+    {
+     "name": "営業日計算 稼働日数 締切逆算 平日祝日 期間 納期 経過",
+     "ratings": 0,
+     "price": 0,
+     "seller": "Phuc Pham",
+     "id": 6772263127
+    }
+   ],
+   "topAny": [
+    {
+     "name": "グラフメーカー - 折れ線・棒・円グラフ作成と集計",
+     "ratings": 1512,
+     "price": 0,
+     "seller": "Masaya Kato",
+     "id": 1412590014
+    },
+    {
+     "name": "交通費メモ - 経費精算の記録とPDF出力",
+     "ratings": 581,
+     "price": 0,
+     "seller": "Masaya Kato",
+     "id": 1262892466
+    }
+   ],
+   "results": 43
+  },
+  {
+   "phrase": "テキスト 差分",
+   "score": 58,
+   "verdict": "worth probing",
+   "matched": 4,
+   "maxNamed": 0,
+   "second": 0,
+   "topNamed": [
+    {
+     "name": "Compare Text: テキスト比較・差分",
+     "ratings": 0,
+     "price": 0,
+     "seller": "Muhammad Awais Younas",
+     "id": 6736656569
+    },
+    {
+     "name": "テキスト比較 - 差分チェッカー",
+     "ratings": 0,
+     "price": 0,
+     "seller": "Linh Phan Nhat Khanh",
+     "id": 6771259815
+    },
+    {
+     "name": "テキスト比較・差分チェック・コード・マージ",
+     "ratings": 0,
+     "price": 0,
+     "seller": "Phuc Pham",
+     "id": 6772266827
+    }
+   ],
+   "topAny": [
+    {
+     "name": "MeiMe : 履歴保存できるメモ帳",
+     "ratings": 6,
+     "price": 0,
+     "seller": "Daichi Kato",
+     "id": 6446994707
+    },
+    {
+     "name": "Text Comp",
+     "ratings": 1,
+     "price": 0,
+     "seller": "Yoichi Nozaki",
+     "id": 719654923
+    }
+   ],
+   "results": 30
+  },
+  {
+   "phrase": "画像 ぼかし",
+   "score": 56,
+   "verdict": "worth probing",
+   "matched": 5,
+   "maxNamed": 11,
+   "second": 5,
+   "topNamed": [
+    {
+     "name": "ぼかし写真処理およびモザイクフィルタ、画像ぼかし",
+     "ratings": 11,
+     "price": 0,
+     "seller": "Appic Stars LLC",
+     "id": 1601094450
+    },
+    {
+     "name": "ぼかし 加工。背景ぼかし。画像ぼかし。写真ぼかす",
+     "ratings": 5,
+     "price": 0,
+     "seller": "Alina Babitskaya",
+     "id": 1628538913
+    },
+    {
+     "name": "写真の背景をぼかす 画像ぼかし加工",
+     "ratings": 4,
+     "price": 0,
+     "seller": "Vladimir Ivakhnenko",
+     "id": 6749166426
+    }
+   ],
+   "topAny": [
+    {
+     "name": "InShot - 動画編集＆写真加工アプリ",
+     "ratings": 855615,
+     "price": 0,
+     "seller": "SHANTANU PTE. LTD.",
+     "id": 997362197
+    },
+    {
+     "name": "BeautyPlus-写真加工、証明写真、自撮りカメラ",
+     "ratings": 395203,
+     "price": 0,
+     "seller": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+     "id": 622434129
+    }
+   ],
+   "results": 47
+  },
+  {
+   "phrase": "領収書 読み取り",
+   "score": 56,
+   "verdict": "worth probing",
+   "matched": 5,
+   "maxNamed": 34,
+   "second": 20,
+   "topNamed": [
+    {
+     "name": "レッピ レシート読み取り 経費精算・領収書Excel化",
+     "ratings": 34,
+     "price": 0,
+     "seller": "kosuke kaya",
+     "id": 6784658845
+    },
+    {
+     "name": "パシャレシ - レシート・領収書読み取り家計簿",
+     "ratings": 20,
+     "price": 0,
+     "seller": "JIAPENG Zhao",
+     "id": 6788028598
+    },
+    {
+     "name": "Reshito - レシート・領収書をAIで読み取り",
+     "ratings": 1,
+     "price": 0,
+     "seller": "BEN STAY LLC",
+     "id": 6799915607
+    }
+   ],
+   "topAny": [
+    {
+     "name": "シンプル家計簿 - 人気の家計簿アプリ（かけいぼ）",
+     "ratings": 462086,
+     "price": 0,
+     "seller": "Komorebi Inc.",
+     "id": 1320730220
+    },
+    {
+     "name": "家計簿「レシートスキャン 」 人気のレシート読み取り家計簿",
+     "ratings": 991,
+     "price": 0,
+     "seller": "TOSHIBA CORPORATION",
+     "id": 1571273616
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "利益率 計算",
+   "score": 53,
+   "verdict": "thin",
+   "matched": 8,
+   "maxNamed": 1,
+   "second": 0,
+   "topNamed": [
+    {
+     "name": "原価・利益率計算機 お店の味方",
+     "ratings": 1,
+     "price": 0,
+     "seller": "Noah's Ark Sapporo LLC",
+     "id": 6807601995
+    },
+    {
+     "name": "利益率計算機 Pro",
+     "ratings": 0,
+     "price": 0,
+     "seller": "Akyno Apps Negocios Digitais Ltda",
+     "id": 6749313462
+    },
+    {
+     "name": "原価率利益率-価格計算アプリ",
+     "ratings": 0,
+     "price": 300,
+     "seller": "Takaaki Sasaki",
+     "id": 1516562426
+    }
+   ],
+   "topAny": [
+    {
+     "name": "家計簿!簡単お小遣い帳　人気の家計簿(かけいぼ)",
+     "ratings": 641529,
+     "price": 0,
+     "seller": "LAN CHEN",
+     "id": 1059224316
+    },
+    {
+     "name": "家計簿マネーフォワード ME - 資産管理もこれ一つで",
+     "ratings": 183986,
+     "price": 0,
+     "seller": "Money Forward Home, Inc.",
+     "id": 594145971
+    }
+   ],
+   "results": 50
+  },
+  {
+   "phrase": "手書き 文字 認識",
+   "score": 53,
+   "verdict": "thin",
+   "matched": 7,
+   "maxNamed": 3,
+   "second": 1,
+   "topNamed": [
+    {
+     "name": "撮ってメモ - 写真メモ・手書きメモ・文字認識",
+     "ratings": 3,
+     "price": 0,
+     "seller": "Kazuhiro Yoshimitsu",
+     "id": 6757076850
+    },
+    {
+     "name": "手書き文字認識 OCR スキャナ",
+     "ratings": 1,
+     "price": 0,
+     "seller": "Al Riaz Ltd",
+     "id": 6760034545
+    },
+    {
+     "name": "テキストピッカー - 写真から文字起こし・手書き文字認識",
+     "ratings": 1,
+     "price": 0,
+     "seller": "OPEN TECH Inc.",
+     "id": 6839986525
+    }
+   ],
+   "topAny": [
+    {
+     "name": "じしょ君 - 国語辞典・英和辞典・和英辞典・翻訳",
+     "ratings": 18296,
+     "price": 0,
+     "seller": "Johan Olsson",
+     "id": 671889349
+    },
+    {
+     "name": "Noteshelf 3: AIノート & PDF",
+     "ratings": 2729,
+     "price": 0,
+     "seller": "Fluid Touch Pte. Ltd.",
+     "id": 6458735203
+    }
+   ],
+   "results": 43
+  },
+  {
+   "phrase": "税込 税抜",
+   "score": 51,
+   "verdict": "thin",
+   "matched": 8,
+   "maxNamed": 10,
+   "second": 0,
+   "topNamed": [
+    {
+     "name": "かんたん税込計算機 - 税抜価格を入力するだけで簡単に税込価格を計算できるシンプルなアプリ",
+     "ratings": 10,
+     "price": 0,
+     "seller": "NAOSHI USAMI",
+     "id": 874803055
+    },
+    {
+     "name": "税込み税抜き計算アプリ　消費税計算",
+     "ratings": 0,
+     "price": 150,
+     "seller": "Takaaki Sasaki",
+     "id": 1528121278
+    },
+    {
+     "name": "TaxIt : 消費税計算機 - 税込・税抜の素早い計算",
+     "ratings": 0,
+     "price": 0,
+     "seller": "SnowdropSoft Co.,Ltd.",
+     "id": 6760087585
+    }
+   ],
+   "topAny": [
+    {
+     "name": "電卓 シンプルでスタイリッシュな計算機アプリ",
+     "ratings": 8200,
+     "price": 0,
+     "seller": "woodsmall inc.",
+     "id": 716402949
+    },
+    {
+     "name": "割引計算・消費税計算 - 税卓",
+     "ratings": 6218,
+     "price": 0,
+     "seller": "NISHI TAKASHI",
+     "id": 837194944
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "座りすぎ リマインダー",
+   "score": 49,
+   "verdict": "thin",
+   "matched": 4,
+   "maxNamed": 11,
+   "second": 3,
+   "topNamed": [
+    {
+     "name": "運動補給リマインダー - 座りすぎ防止の鬼軍曹",
+     "ratings": 11,
+     "price": 0,
+     "seller": "Osawa Shunsuke",
+     "id": 6504858488
+    },
+    {
+     "name": "座りすぎ防止タイマー 〜休憩リマインダー〜",
+     "ratings": 3,
+     "price": 0,
+     "seller": "Tomohito Kii",
+     "id": 6759881406
+    },
+    {
+     "name": "Unsit：座りすぎ防止リマインダー",
+     "ratings": 0,
+     "price": 0,
+     "seller": "传立 甘",
+     "id": 6816102358
+    }
+   ],
+   "topAny": [
+    {
+     "name": "休憩タイマー 座りすぎ対策 ストレッチ習慣",
+     "ratings": 8,
+     "price": 0,
+     "seller": "OfficeMOVE Co.,Ltd.",
+     "id": 6755619435
+    },
+    {
+     "name": "腰痛改善 & 姿勢矯正 - ヘルニア・坐骨神経痛",
+     "ratings": 4,
+     "price": 0,
+     "seller": "Oguz Kaytanci",
+     "id": 6758082094
+    }
+   ],
+   "results": 49
+  },
+  {
+   "phrase": "動画 GIF 変換",
+   "score": 47,
+   "verdict": "thin",
+   "matched": 12,
+   "maxNamed": 8,
+   "second": 1,
+   "topNamed": [
+    {
+     "name": "動画をGIFに変換 - GIF作成 & 編集を簡単に",
+     "ratings": 8,
+     "price": 0,
+     "seller": "Osawa Shunsuke",
+     "id": 6480028581
+    },
+    {
+     "name": "GIF動画変換 - GIF to Video",
+     "ratings": 1,
+     "price": 0,
+     "seller": "SAYAKA KAMIYA",
+     "id": 6782367180
+    },
+    {
+     "name": "VideoGif - 動画GIF変換・作成・メーカー",
+     "ratings": 1,
+     "price": 0,
+     "seller": "BYNET CO., LTD.",
+     "id": 6785157181
+    }
+   ],
+   "topAny": [
+    {
+     "name": "動画保存〜動画クリップをバックグラウンド再生〜BREMEN",
+     "ratings": 213047,
+     "price": 0,
+     "seller": "LEGLUS, Inc.",
+     "id": 1450064643
+    },
+    {
+     "name": "VLLO - AI動画編集アプリ",
+     "ratings": 195987,
+     "price": 0,
+     "seller": "vimosoft",
+     "id": 952050883
+    }
+   ],
+   "results": 49
+  },
+  {
+   "phrase": "コーヒー 比率",
+   "score": 46,
+   "verdict": "thin",
+   "matched": 6,
+   "maxNamed": 1,
+   "second": 1,
+   "topNamed": [
+    {
+     "name": "BrewSmart：コーヒー比率計算",
+     "ratings": 1,
+     "price": 0,
+     "seller": "KEN TOMINAGA",
+     "id": 6745852921
+    },
+    {
+     "name": "コーヒー比率計算 - 抽出ガイド",
+     "ratings": 1,
+     "price": 0,
+     "seller": "守信 尚",
+     "id": 6768997826
+    },
+    {
+     "name": "コーヒー比率計算機",
+     "ratings": 0,
+     "price": 0,
+     "seller": "Alper Sumer Guc",
+     "id": 6779411294
+    }
+   ],
+   "topAny": [
+    {
+     "name": "FourSix コーヒータイマー",
+     "ratings": 14,
+     "price": 0,
+     "seller": "Jonathan Duenas",
+     "id": 1519905670
+    },
+    {
+     "name": "ハンドドリップ・コーヒー抽出タイマー：Gota",
+     "ratings": 9,
+     "price": 0,
+     "seller": "Jose Antonio Neto Suarez",
+     "id": 6759263991
+    }
+   ],
+   "results": 49
+  },
+  {
+   "phrase": "動画 トリミング",
+   "score": 46,
+   "verdict": "thin",
+   "matched": 3,
+   "maxNamed": 334,
+   "second": 66,
+   "topNamed": [
+    {
+     "name": "動画 トリミング: 回転, 反転と切り取りビデオ編集",
+     "ratings": 334,
+     "price": 0,
+     "seller": "Fitness Labs SRL",
+     "id": 1465108774
+    },
+    {
+     "name": "動画切り抜き & トリミング - 動画の切り取り・カット",
+     "ratings": 66,
+     "price": 0,
+     "seller": "WEBDIA INC.",
+     "id": 1539551820
+    },
+    {
+     "name": "JoinCut - 動画結合・トリミング",
+     "ratings": 13,
+     "price": 0,
+     "seller": "mongdaewon",
+     "id": 6783549579
+    }
+   ],
+   "topAny": [
+    {
+     "name": "InShot - 動画編集＆写真加工アプリ",
+     "ratings": 855533,
+     "price": 0,
+     "seller": "SHANTANU PTE. LTD.",
+     "id": 997362197
+    },
+    {
+     "name": "Canva(キャンバ): 画像・動画編集 & AIデザイン",
+     "ratings": 578752,
+     "price": 0,
+     "seller": "Canva Pty Ltd",
+     "id": 897446215
+    }
+   ],
+   "results": 44
+  },
+  {
+   "phrase": "MOV MP4 変換",
+   "score": 43,
+   "verdict": "thin",
+   "matched": 7,
+   "maxNamed": 80,
+   "second": 55,
+   "topNamed": [
+    {
+     "name": "MovP4 - MP4 変換",
+     "ratings": 80,
+     "price": 0,
+     "seller": "REAFO CO., LTD.",
+     "id": 1066740966
+    },
+    {
+     "name": "どうが圧縮変換 - movからmp4 動画からmp3音声抽出",
+     "ratings": 55,
+     "price": 0,
+     "seller": "Motoki Takahashi",
+     "id": 6741351588
+    },
+    {
+     "name": "MOVからMP4に変換",
+     "ratings": 0,
+     "price": 0,
+     "seller": "Kartika Ardiani",
+     "id": 6737885866
+    }
+   ],
+   "topAny": [
+    {
+     "name": "かんたん動画圧縮 - リサイズやファイル形式の変換",
+     "ratings": 16526,
+     "price": 0,
+     "seller": "Osawa Shunsuke",
+     "id": 1536338554
+    },
+    {
+     "name": "MP3変換/抽出 - Easy MP3 Converter",
+     "ratings": 11507,
+     "price": 0,
+     "seller": "WEBDIA INC.",
+     "id": 1435666023
+    }
+   ],
+   "results": 47
+  },
+  {
+   "phrase": "割合 計算",
+   "score": 43,
+   "verdict": "thin",
+   "matched": 6,
+   "maxNamed": 89,
+   "second": 2,
+   "topNamed": [
+    {
+     "name": "比率計算機・割合合計計算機",
+     "ratings": 89,
+     "price": 0,
+     "seller": "SHIGETO TAKAGI",
+     "id": 720675689
+    },
+    {
+     "name": "比べる量・もとにする量・割合の計算",
+     "ratings": 2,
+     "price": 0,
+     "seller": "Glindemann, Sennoun, Langer GbR",
+     "id": 1497475260
+    },
+    {
+     "name": "割合計算機",
+     "ratings": 1,
+     "price": 0,
+     "seller": "Shoichiro Asai",
+     "id": 6477940610
+    }
+   ],
+   "topAny": [
+    {
+     "name": "万能電卓：多機能計算機",
+     "ratings": 22443,
+     "price": 0,
+     "seller": "Cleveni Inc.",
+     "id": 1221235593
+    },
+    {
+     "name": "【コスモの公式】アプリ",
+     "ratings": 19301,
+     "price": 0,
+     "seller": "COSMO OIL COMPANY,LIMITED",
+     "id": 994587658
+    }
+   ],
+   "results": 50
+  },
+  {
+   "phrase": "時差 計算",
+   "score": 42,
+   "verdict": "thin",
+   "matched": 10,
+   "maxNamed": 12,
+   "second": 3,
+   "topNamed": [
+    {
+     "name": "Savvy Time: 世界時計・時差計算",
+     "ratings": 12,
+     "price": 0,
+     "seller": "Savvy Time LLC",
+     "id": 1604337442
+    },
+    {
+     "name": "時差計算-世界時計,タイムゾーン,昼夜,就業時間を一覧表示",
+     "ratings": 3,
+     "price": 0,
+     "seller": "Hajime Suzuki",
+     "id": 6472414655
+    },
+    {
+     "name": "時差計算 - TDCalc",
+     "ratings": 1,
+     "price": 0,
+     "seller": "隆明 弥生",
+     "id": 556426003
+    }
+   ],
+   "topAny": [
+    {
+     "name": "シフトボード：バイトの給料計算とシフト管理",
+     "ratings": 536552,
+     "price": 0,
+     "seller": "Recruit Co.,Ltd.",
+     "id": 747364886
+    },
+    {
+     "name": "駐車場料金検索〜PPPark!〜",
+     "ratings": 49383,
+     "price": 0,
+     "seller": "interes Corp.",
+     "id": 673031121
+    }
+   ],
+   "results": 50
+  },
+  {
+   "phrase": "九九 練習",
+   "score": 41,
+   "verdict": "thin",
+   "matched": 13,
+   "maxNamed": 5,
+   "second": 2,
+   "topNamed": [
+    {
+     "name": "九九ドリル - たのしい練習アプリ",
+     "ratings": 5,
+     "price": 0,
+     "seller": "Jin Hori",
+     "id": 6819507632
+    },
+    {
+     "name": "小学2年生 かけ算九九練習ドリル - 算数勉強",
+     "ratings": 2,
+     "price": 0,
+     "seller": "Junpei Shimotsu",
+     "id": 1463727141
+    },
+    {
+     "name": "算数の練習｜九九・計算ドリル・文章題 さんすうのもり",
+     "ratings": 2,
+     "price": 0,
+     "seller": "JUNYA TOGA",
+     "id": 6775883169
+    }
+   ],
+   "topAny": [
+    {
+     "name": "ひよこ暗算：暗算トレーニング・計算ゲーム・脳トレ・算数・九九",
+     "ratings": 16638,
+     "price": 0,
+     "seller": "Tatsuhiro Yamashita",
+     "id": 1177073966
+    },
+    {
+     "name": "さんすうアプリで計算ドリル - ハンター算数",
+     "ratings": 4515,
+     "price": 0,
+     "seller": "Kazue Kuga",
+     "id": 1596296620
+    }
+   ],
+   "results": 46
+  },
+  {
+   "phrase": "動画 回転",
+   "score": 38,
+   "verdict": "crowded",
+   "matched": 5,
+   "maxNamed": 334,
+   "second": 333,
+   "topNamed": [
+    {
+     "name": "動画 トリミング: 回転, 反転と切り取りビデオ編集",
+     "ratings": 334,
+     "price": 0,
+     "seller": "Fitness Labs SRL",
+     "id": 1465108774
+    },
+    {
+     "name": "動画回転+動画反転 VRF",
+     "ratings": 333,
+     "price": 0,
+     "seller": "Sounak Sarkar",
+     "id": 1071677375
+    },
+    {
+     "name": "動画回転+動画反転",
+     "ratings": 2,
+     "price": 150,
+     "seller": "Sounak Sarkar",
+     "id": 1071677371
+    }
+   ],
+   "topAny": [
+    {
+     "name": "InShot - 動画編集＆写真加工アプリ",
+     "ratings": 855533,
+     "price": 0,
+     "seller": "SHANTANU PTE. LTD.",
+     "id": 997362197
+    },
+    {
+     "name": "VLLO - AI動画編集アプリ",
+     "ratings": 195987,
+     "price": 0,
+     "seller": "vimosoft",
+     "id": 952050883
+    }
+   ],
+   "results": 45
+  },
+  {
+   "phrase": "実寸 印刷",
+   "score": 36,
+   "verdict": "crowded",
+   "matched": 16,
+   "maxNamed": 6,
+   "second": 1,
+   "topNamed": [
+    {
+     "name": "印刷 ぴったり - 実寸サイズで写真印刷・原寸プリント",
+     "ratings": 6,
+     "price": 0,
+     "seller": "NEXUS Incorporated",
+     "id": 6828254557
+    },
+    {
+     "name": "写真印刷レイアウト-A4実寸プリント・サイズ指定印刷",
+     "ratings": 1,
+     "price": 0,
+     "seller": "玉伶 杨",
+     "id": 6783861542
+    },
+    {
+     "name": "実寸印刷",
+     "ratings": 0,
+     "price": 0,
+     "seller": "Francesco Crema",
+     "id": 6843371788
+    }
+   ],
+   "topAny": [
+    {
+     "name": "でかプリント - 等身大パネル、超巨大ポスター印刷",
+     "ratings": 422,
+     "price": 0,
+     "seller": "MEDIANAVI,Inc.",
+     "id": 844810583
+    },
+    {
+     "name": "実寸フォト",
+     "ratings": 322,
+     "price": 0,
+     "seller": "Takehito Takashimada",
+     "id": 1317511824
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "カラーピッカー",
+   "score": 36,
+   "verdict": "crowded",
+   "matched": 24,
+   "maxNamed": 17,
+   "second": 13,
+   "topNamed": [
+    {
+     "name": "カラーピッカー：スポイト・色抽出",
+     "ratings": 17,
+     "price": 0,
+     "seller": "Hue Hoang Thi",
+     "id": 1400884755
+    },
+    {
+     "name": "カラーピッカー　カラーコードから色を変換してデザインを効率化",
+     "ratings": 13,
+     "price": 0,
+     "seller": "yuki tanabe",
+     "id": 755430889
+    },
+    {
+     "name": "イメージカラーピッカー  RGB",
+     "ratings": 8,
+     "price": 0,
+     "seller": "Vitalii Gryniuk",
+     "id": 1072931115
+    }
+   ],
+   "topAny": [
+    {
+     "name": "WhatsApp",
+     "ratings": 270485,
+     "price": 0,
+     "seller": "WhatsApp Inc.",
+     "id": 310633997
+    },
+    {
+     "name": "Art Set 4",
+     "ratings": 4263,
+     "price": 0,
+     "seller": "Lofopi Ltd",
+     "id": 1418530800
+    }
+   ],
+   "results": 49
+  },
+  {
+   "phrase": "画像 透過",
+   "score": 30,
+   "verdict": "crowded",
+   "matched": 5,
+   "maxNamed": 2865,
+   "second": 23,
+   "topNamed": [
+    {
+     "name": "背景透過 - 画像を消去しま",
+     "ratings": 2865,
+     "price": 0,
+     "seller": "Honk Honk Punch Pty Ltd",
+     "id": 989920057
+    },
+    {
+     "name": "PhotoCut Pro - 背景 削除 と 画像 透過",
+     "ratings": 23,
+     "price": 0,
+     "seller": "IMAGIX AI Private Limited",
+     "id": 1462045549
+    },
+    {
+     "name": "Photo2Photo: 画像切り取り、写真・画像の背景透過",
+     "ratings": 17,
+     "price": 0,
+     "seller": "Peml Art, TOO",
+     "id": 1568492971
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Canva(キャンバ): 画像・動画編集 & AIデザイン",
+     "ratings": 579026,
+     "price": 0,
+     "seller": "Canva Pty Ltd",
+     "id": 897446215
+    },
+    {
+     "name": "PicCollage 写真加工、画像編集、コラージュアプリ",
+     "ratings": 269790,
+     "price": 0,
+     "seller": "Cardinal Blue Software, Inc",
+     "id": 448639966
+    }
+   ],
+   "results": 38
+  },
+  {
+   "phrase": "周波数 発生",
+   "score": 29,
+   "verdict": "crowded",
+   "matched": 7,
+   "maxNamed": 191,
+   "second": 149,
+   "topNamed": [
+    {
+     "name": "周波数アプリ Hz ヘルツ トーンジェネレーター 発生器",
+     "ratings": 191,
+     "price": 0,
+     "seller": "汇杭 钟",
+     "id": 1603037697
+    },
+    {
+     "name": "周波数音波発生器",
+     "ratings": 149,
+     "price": 0,
+     "seller": "David Krejci",
+     "id": 6478711398
+    },
+    {
+     "name": "周波数発生器: ヘルツ音",
+     "ratings": 27,
+     "price": 0,
+     "seller": "Moonbush Games & Utilities App GmbH",
+     "id": 6468866671
+    }
+   ],
+   "topAny": [
+    {
+     "name": "トーンジェネレーター・ヘルツ測定-超音波、水抜き音、水を出す",
+     "ratings": 136,
+     "price": 0,
+     "seller": "Artem Popov",
+     "id": 1660492550
+    },
+    {
+     "name": "マルチトーンジェネレーター（信号発生器）",
+     "ratings": 83,
+     "price": 0,
+     "seller": "Loop-Sessions.LLC.",
+     "id": 954158579
+    }
+   ],
+   "results": 45
+  },
+  {
+   "phrase": "重複 写真 削除",
+   "score": 24,
+   "verdict": "crowded",
+   "matched": 26,
+   "maxNamed": 189,
+   "second": 151,
+   "topNamed": [
+    {
+     "name": "AI Clean - 重複した写真と動画を削除",
+     "ratings": 189,
+     "price": 0,
+     "seller": "Shenzhen Hopemobi Technology Co., Ltd.",
+     "id": 6498886052
+    },
+    {
+     "name": "AI CleanKit: 写真整理・重複削除で容量確保",
+     "ratings": 151,
+     "price": 0,
+     "seller": "STAR LIGHTHOUSE TECHNOLOGY PTE. LTD.",
+     "id": 6751531813
+    },
+    {
+     "name": "Photo Remover - 重複写真・類似写真を削除",
+     "ratings": 81,
+     "price": 0,
+     "seller": "WEBDIA INC.",
+     "id": 1597695980
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Cleanup：スマホ写真をかんたん整理！",
+     "ratings": 30095,
+     "price": 0,
+     "seller": "CODEWAY TECHNOLOGIES - FZCO",
+     "id": 1510944943
+    },
+    {
+     "name": "AI Cleaner: ストレージ最適化＆写真クリーナー",
+     "ratings": 11478,
+     "price": 0,
+     "seller": "GRIMLAX TRADE,S.L.",
+     "id": 6448330325
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "画像 縮小",
+   "score": 22,
+   "verdict": "crowded",
+   "matched": 8,
+   "maxNamed": 11319,
+   "second": 4505,
+   "topNamed": [
+    {
+     "name": "動画やビデオを圧縮 - 動画サイズを小さくする,写真画像縮小",
+     "ratings": 11319,
+     "price": 0,
+     "seller": "俐 马",
+     "id": 1422359394
+    },
+    {
+     "name": "写真リサイズ 画像サイズ変更 & 縮小アプリ",
+     "ratings": 4505,
+     "price": 0,
+     "seller": "Ryoichi Fukugawa",
+     "id": 1591039447
+    },
+    {
+     "name": "動画圧縮 - 画像圧縮,ビデオ写真縮小アプリ",
+     "ratings": 102,
+     "price": 0,
+     "seller": "俐 马",
+     "id": 1564226918
+    }
+   ],
+   "topAny": [
+    {
+     "name": "InstaSize画像サイズ: 写真の圧縮とトリミング",
+     "ratings": 23341,
+     "price": 0,
+     "seller": "Instasize Inc.",
+     "id": 576649830
+    },
+    {
+     "name": "画像サイズ",
+     "ratings": 14233,
+     "price": 0,
+     "seller": "Vitalij Schaefer",
+     "id": 670766542
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "乱数 生成",
+   "score": 19,
+   "verdict": "crowded",
+   "matched": 18,
+   "maxNamed": 178,
+   "second": 86,
+   "topNamed": [
+    {
+     "name": "ルーレット・乱数生成・サイコロ",
+     "ratings": 178,
+     "price": 0,
+     "seller": "Aleksandr Bichurin",
+     "id": 1476396989
+    },
+    {
+     "name": "ラッキー宝くじ - ロト、LOTO乱数の生成",
+     "ratings": 86,
+     "price": 0,
+     "seller": "伟 雷",
+     "id": 6448287320
+    },
+    {
+     "name": "乱数ジェネレーター – ランダム数字を簡単生成",
+     "ratings": 50,
+     "price": 0,
+     "seller": "Natalia Jakubczyk-Gajewska",
+     "id": 1671445253
+    }
+   ],
+   "topAny": [
+    {
+     "name": "乱数ジェネレーターX",
+     "ratings": 781,
+     "price": 0,
+     "seller": "Yuki Yamagishi",
+     "id": 6471918556
+    },
+    {
+     "name": "意思疎通 - 価値観のズレを楽しむパーティゲーム",
+     "ratings": 177,
+     "price": 0,
+     "seller": "go maeda",
+     "id": 6479680972
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "時計 読み方",
+   "score": 18,
+   "verdict": "crowded",
+   "matched": 14,
+   "maxNamed": 341,
+   "second": 55,
+   "topNamed": [
+    {
+     "name": "さわってわかる時計の読み方",
+     "ratings": 341,
+     "price": 0,
+     "seller": "AMGAMES, INC.",
+     "id": 1251796553
+    },
+    {
+     "name": "時計の読み方アプリ とけいのおべんきょう・幼児知育 小1小2",
+     "ratings": 55,
+     "price": 0,
+     "seller": "Shojiro Yanagisawa",
+     "id": 6757105557
+    },
+    {
+     "name": "時計くみたてパズル - 楽しく学ぶ！時計の読み方",
+     "ratings": 19,
+     "price": 0,
+     "seller": "Naoya Sangu",
+     "id": 541556830
+    }
+   ],
+   "topAny": [
+    {
+     "name": "無限時計",
+     "ratings": 45160,
+     "price": 0,
+     "seller": "Koichiro Kamada",
+     "id": 1064833509
+    },
+    {
+     "name": "デジタル時計 - LED目覚まし時計,ロック画面ウィジェット",
+     "ratings": 30701,
+     "price": 0,
+     "seller": "俊杰 阮",
+     "id": 1287009111
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "年齢 計算",
+   "score": 18,
+   "verdict": "crowded",
+   "matched": 19,
+   "maxNamed": 370,
+   "second": 279,
+   "topNamed": [
+    {
+     "name": "年齢計算「今、何歳？」「あの時、何歳？」- 年齢チェッカー",
+     "ratings": 370,
+     "price": 0,
+     "seller": "mitsuhiro nara",
+     "id": 1343064999
+    },
+    {
+     "name": "年齢早見表／生活に役立つ計算アプリ",
+     "ratings": 279,
+     "price": 0,
+     "seller": "SHUUICHI WATANABE",
+     "id": 1443439085
+    },
+    {
+     "name": "年齢計算機, 赤ちゃんの月齢を計算",
+     "ratings": 28,
+     "price": 0,
+     "seller": "EONSOFT",
+     "id": 899851109
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Pep Up - 健康年齢・医療費がわかる健康管理アプリ",
+     "ratings": 101677,
+     "price": 0,
+     "seller": "JMDC Inc.",
+     "id": 1109651121
+    },
+    {
+     "name": "毎日 脳トレ - 1日5分で脳の診断ができるパズルゲーム",
+     "ratings": 71687,
+     "price": 0,
+     "seller": "nullhouse Inc.",
+     "id": 1579132658
+    }
+   ],
+   "results": 49
+  },
+  {
+   "phrase": "旅行 持ち物 リスト",
+   "score": 18,
+   "verdict": "crowded",
+   "matched": 39,
+   "maxNamed": 379,
+   "second": 214,
+   "topNamed": [
+    {
+     "name": "Packr 旅行の持ち物チェックリストアプリ",
+     "ratings": 379,
+     "price": 0,
+     "seller": "Jeremie Leroy",
+     "id": 1208312901
+    },
+    {
+     "name": "モチモノート - 持ち物リストが旅行やキャンプに最適",
+     "ratings": 214,
+     "price": 0,
+     "seller": "junko inoda",
+     "id": 1507645215
+    },
+    {
+     "name": "旅行の持ち物リスト",
+     "ratings": 131,
+     "price": 0,
+     "seller": "MEMORY LEAK, LIMITED LIABILITY CO.",
+     "id": 1625459516
+    }
+   ],
+   "topAny": [
+    {
+     "name": "-tabiori- 共有できる旅のしおり・旅行計画アプリ",
+     "ratings": 62048,
+     "price": 0,
+     "seller": "GOTARU, Co., LTD.",
+     "id": 1193502519
+    },
+    {
+     "name": "Checklist：買い物・持ち物チェックリスト",
+     "ratings": 2901,
+     "price": 0,
+     "seller": "Koji Ito",
+     "id": 521946672
+    }
+   ],
+   "results": 49
+  },
+  {
+   "phrase": "見積書 作成",
+   "score": 18,
+   "verdict": "crowded",
+   "matched": 27,
+   "maxNamed": 409,
+   "second": 191,
+   "topNamed": [
+    {
+     "name": "PDFor 請求書見積書領収書納品書作成 PDFエクスポート",
+     "ratings": 409,
+     "price": 0,
+     "seller": "玺 章",
+     "id": 6737734607
+    },
+    {
+     "name": "請求書作成アプリ - 見積もり 見積書作成",
+     "ratings": 191,
+     "price": 0,
+     "seller": "Naoki Yahata",
+     "id": 6747942011
+    },
+    {
+     "name": "請求書作成 - 見積書から領収書まで作成",
+     "ratings": 172,
+     "price": 0,
+     "seller": "WEBDIA INC.",
+     "id": 1661590528
+    }
+   ],
+   "topAny": [
+    {
+     "name": "請求書作成アプリ - Misoca",
+     "ratings": 15241,
+     "price": 0,
+     "seller": "YAYOI CO.,LTD.",
+     "id": 1026534800
+    },
+    {
+     "name": "請求書作成アプリ - ジムー：インボイス制度対応",
+     "ratings": 6216,
+     "price": 0,
+     "seller": "FandMnet Co.,Ltd.",
+     "id": 880562158
+    }
+   ],
+   "results": 50
+  },
+  {
+   "phrase": "単位 変換",
+   "score": 18,
+   "verdict": "crowded",
+   "matched": 37,
+   "maxNamed": 493,
+   "second": 142,
+   "topNamed": [
+    {
+     "name": "単位変換・換算計算機アプリ",
+     "ratings": 493,
+     "price": 0,
+     "seller": "SHIGETO TAKAGI",
+     "id": 531287907
+    },
+    {
+     "name": "単位換算 2021: 単位変換アプリ",
+     "ratings": 142,
+     "price": 0,
+     "seller": "HairX LLC",
+     "id": 1515666116
+    },
+    {
+     "name": "電卓-関数電卓・通貨換算・単位変換",
+     "ratings": 85,
+     "price": 0,
+     "seller": "Wuhan Ananta Technology Co., Ltd.",
+     "id": 1521827072
+    }
+   ],
+   "topAny": [
+    {
+     "name": "万能電卓：多機能計算機",
+     "ratings": 22443,
+     "price": 0,
+     "seller": "Cleveni Inc.",
+     "id": 1221235593
+    },
+    {
+     "name": "ユニコード文字コード - 特殊文字記号",
+     "ratings": 6329,
+     "price": 0,
+     "seller": "山 钟",
+     "id": 955146342
+    }
+   ],
+   "results": 46
+  },
+  {
+   "phrase": "水分 摂取",
+   "score": 16,
+   "verdict": "crowded",
+   "matched": 9,
+   "maxNamed": 2537,
+   "second": 155,
+   "topNamed": [
+    {
+     "name": "水分摂取量のための水分補給のお知らせ WaterMinder",
+     "ratings": 2537,
+     "price": 0,
+     "seller": "Funn Media, LLC",
+     "id": 653031147
+    },
+    {
+     "name": "水分補給・摂取量の記録とリマインダー - MizuNote",
+     "ratings": 155,
+     "price": 0,
+     "seller": "Bearcode Co.",
+     "id": 6692617194
+    },
+    {
+     "name": "水分摂取リマインダーとドリンクトラッカー",
+     "ratings": 142,
+     "price": 0,
+     "seller": "Wachanga LTD",
+     "id": 1417038587
+    }
+   ],
+   "topAny": [
+    {
+     "name": "水分補給 Waterllama 水分補給記録 水分",
+     "ratings": 10492,
+     "price": 0,
+     "seller": "Llama Luna Apps Inc",
+     "id": 1454778585
+    },
+    {
+     "name": "Plant Nanny 水分補給 飲水記録 リマインダ",
+     "ratings": 4393,
+     "price": 0,
+     "seller": "SPARKFUL INC.",
+     "id": 1424178757
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "パスワード 生成",
+   "score": 16,
+   "verdict": "crowded",
+   "matched": 12,
+   "maxNamed": 9071,
+   "second": 585,
+   "topNamed": [
+    {
+     "name": "パスワード管理 - 入力や生成が簡単なEasy Pass2",
+     "ratings": 9071,
+     "price": 500,
+     "seller": "KAIHATSUISHIN CO., LTD.",
+     "id": 1330354828
+    },
+    {
+     "name": "かんたんパスワード生成 - ランダムな文字列ジェネレーター",
+     "ratings": 585,
+     "price": 0,
+     "seller": "Daiki Tsukuda",
+     "id": 1532303743
+    },
+    {
+     "name": "強力パスワード生成: ランダムパスワードジェネレーター",
+     "ratings": 46,
+     "price": 300,
+     "seller": "Codepaint Inc.",
+     "id": 1634565250
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Clipbox+",
+     "ratings": 91120,
+     "price": 0,
+     "seller": "IX Limited Liability Company",
+     "id": 1385380145
+    },
+    {
+     "name": "パスワード管理 - 面倒なパスワードを一括管理",
+     "ratings": 44722,
+     "price": 0,
+     "seller": "Masaki Sato",
+     "id": 1033728716
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "画像 結合",
+   "score": 13,
+   "verdict": "crowded",
+   "matched": 19,
+   "maxNamed": 796,
+   "second": 73,
+   "topNamed": [
+    {
+     "name": "Stitch It: スクショ・画像結合",
+     "ratings": 796,
+     "price": 0,
+     "seller": "Thirty Seven Inc.",
+     "id": 554594252
+    },
+    {
+     "name": "画像結合 - ConcatImg",
+     "ratings": 73,
+     "price": 0,
+     "seller": "Koichiro Umemiya",
+     "id": 1547751825
+    },
+    {
+     "name": "ぺたっとフォト 写真結合・スクショ連結 画像を繋げる",
+     "ratings": 44,
+     "price": 0,
+     "seller": "Masayoshi Okada",
+     "id": 6747836006
+    }
+   ],
+   "topAny": [
+    {
+     "name": "PicCollage 写真加工、画像編集、コラージュアプリ",
+     "ratings": 269761,
+     "price": 0,
+     "seller": "Cardinal Blue Software, Inc",
+     "id": 448639966
+    },
+    {
+     "name": "Picsart (ピクスアート) 写真加工&動画編集アプリ",
+     "ratings": 247205,
+     "price": 0,
+     "seller": "PicsArt, Inc.",
+     "id": 587366035
+    }
+   ],
+   "results": 49
+  },
+  {
+   "phrase": "割り勘 計算",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 16,
+   "maxNamed": 1626,
+   "second": 106,
+   "topNamed": [
+    {
+     "name": "ガソリン代はいくら？-燃費計算、割り勘などにも対応！",
+     "ratings": 1626,
+     "price": 0,
+     "seller": "Kazuya Fujita",
+     "id": 1474115189
+    },
+    {
+     "name": "GasWari - ガソリン代・割り勘計算",
+     "ratings": 106,
+     "price": 0,
+     "seller": "ONTRAILS",
+     "id": 1580335341
+    },
+    {
+     "name": "ペリシェア｜割り勘計算・旅行の立替精算",
+     "ratings": 19,
+     "price": 0,
+     "seller": "HERAC LLC",
+     "id": 6761559930
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Kyash｜買い物に便利なVisaのタッチ決済・後払いも対応",
+     "ratings": 75607,
+     "price": 0,
+     "seller": "Kyash Inc.",
+     "id": 1084264883
+    },
+    {
+     "name": "J-Coin Pay｜お得で便利なスマホ決済アプリ",
+     "ratings": 40356,
+     "price": 0,
+     "seller": "Mizuho Bank, Ltd.",
+     "id": 1447086572
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "血圧 記録",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 26,
+   "maxNamed": 2437,
+   "second": 2350,
+   "topNamed": [
+    {
+     "name": "シンプルな血圧手帳 - 高血圧の測定記録・管理・グラフノート",
+     "ratings": 2437,
+     "price": 0,
+     "seller": "Taro Horiguchi",
+     "id": 1488974773
+    },
+    {
+     "name": "血圧日記 - 血圧手帳・血圧記録・PDF出力",
+     "ratings": 2350,
+     "price": 0,
+     "seller": "Tiny Effort Inc.",
+     "id": 1229327061
+    },
+    {
+     "name": "SmartBP：血圧を記録・血圧手帳・血圧計と連携",
+     "ratings": 1305,
+     "price": 0,
+     "seller": "Evolve Medical Systems, LLC",
+     "id": 519076558
+    }
+   ],
+   "topAny": [
+    {
+     "name": "【公式】お薬手帳-ポイントも貯まる",
+     "ratings": 218362,
+     "price": 0,
+     "seller": "kusurinomadoguchi, inc.",
+     "id": 952969231
+    },
+    {
+     "name": "OMRON Connect",
+     "ratings": 107700,
+     "price": 0,
+     "seller": "OMRON HEALTHCARE Co., Ltd.",
+     "id": 1003177043
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "PDF 画像 変換",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 28,
+   "maxNamed": 2714,
+   "second": 451,
+   "topNamed": [
+    {
+     "name": "PDF変換 写真画像をPDF変換。オフラインでカメラスキャン",
+     "ratings": 2714,
+     "price": 0,
+     "seller": "Ryunosuke Nagase",
+     "id": 1637249390
+    },
+    {
+     "name": "画像コンバーター: 写真を PDF に変換します。",
+     "ratings": 451,
+     "price": 0,
+     "seller": "Fitness Labs SRL",
+     "id": 1493793243
+    },
+    {
+     "name": "PDF を画像に変換 - JPG, PNG, HEIC",
+     "ratings": 267,
+     "price": 0,
+     "seller": "Vitalij Schaefer",
+     "id": 1575128484
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Adobe Scan: OCR付PDFスキャナーアプリ",
+     "ratings": 323414,
+     "price": 0,
+     "seller": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
+     "id": 1199564834
+    },
+    {
+     "name": "Adobe Acrobat Reader：PDFの編集と変換",
+     "ratings": 110724,
+     "price": 0,
+     "seller": "ADOBE SYSTEMS SOFTWARE IRELAND LIMITED",
+     "id": 469337564
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "日数 計算",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 25,
+   "maxNamed": 4423,
+   "second": 556,
+   "topNamed": [
+    {
+     "name": "日付電卓 - 日数・日付・時間計算",
+     "ratings": 4423,
+     "price": 0,
+     "seller": "山 钟",
+     "id": 552798167
+    },
+    {
+     "name": "日付電卓 - 日数・日時・時間計算機",
+     "ratings": 556,
+     "price": 0,
+     "seller": "山 钟",
+     "id": 816849128
+    },
+    {
+     "name": "日時電卓 - 日付計算機 時間計算機 日数カウント アプリ",
+     "ratings": 44,
+     "price": 0,
+     "seller": "FugaPiyo Inc.",
+     "id": 1547673028
+    }
+   ],
+   "topAny": [
+    {
+     "name": "推して何日？ 今日も推してるあなたに、推し活記録はこれひとつ",
+     "ratings": 29043,
+     "price": 0,
+     "seller": "TownWiFi Inc.",
+     "id": 1519067282
+    },
+    {
+     "name": "あと何日 カウントダウン&カウントアップタイマー",
+     "ratings": 14502,
+     "price": 0,
+     "seller": "Yoji Shimobayashi",
+     "id": 919998681
+    }
+   ],
+   "results": 50
+  },
+  {
+   "phrase": "消費税 計算",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 19,
+   "maxNamed": 6218,
+   "second": 525,
+   "topNamed": [
+    {
+     "name": "割引計算・消費税計算 - 税卓",
+     "ratings": 6218,
+     "price": 0,
+     "seller": "NISHI TAKASHI",
+     "id": 837194944
+    },
+    {
+     "name": "計算機!!　- 消費税（2ボタン）対応の、電卓アプリ",
+     "ratings": 525,
+     "price": 0,
+     "seller": "sky-nexus Inc.",
+     "id": 1476140837
+    },
+    {
+     "name": "消費税電卓 - 消費税を簡単に計算",
+     "ratings": 68,
+     "price": 0,
+     "seller": "Takao Ichimura",
+     "id": 1475187358
+    }
+   ],
+   "topAny": [
+    {
+     "name": "確定申告はfreee 会計ソフト - 会計アプリで青色申告",
+     "ratings": 101322,
+     "price": 0,
+     "seller": "freee k.k.",
+     "id": 811207074
+    },
+    {
+     "name": "計算機+ 式が見える電卓",
+     "ratings": 46311,
+     "price": 0,
+     "seller": "MASANORI SHIBUYA",
+     "id": 874401572
+    }
+   ],
+   "results": 49
+  },
+  {
+   "phrase": "動画 字幕",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 19,
+   "maxNamed": 9329,
+   "second": 3887,
+   "topNamed": [
+    {
+     "name": "VDIT - AI動画編集, 自動字幕, ブイログ",
+     "ratings": 9329,
+     "price": 0,
+     "seller": "ImgBase, Inc.",
+     "id": 1483410865
+    },
+    {
+     "name": "俺の字幕動画",
+     "ratings": 3887,
+     "price": 0,
+     "seller": "kazuki oota",
+     "id": 578914169
+    },
+    {
+     "name": "Subcap 字幕・字幕アプリ・自動字幕・動画字幕翻訳",
+     "ratings": 105,
+     "price": 0,
+     "seller": "RATEL BILISIM HIZMETLERI LTD STI",
+     "id": 1571349902
+    }
+   ],
+   "topAny": [
+    {
+     "name": "InShot - 動画編集＆写真加工アプリ",
+     "ratings": 855615,
+     "price": 0,
+     "seller": "SHANTANU PTE. LTD.",
+     "id": 997362197
+    },
+    {
+     "name": "VLLO - AI動画編集アプリ",
+     "ratings": 196016,
+     "price": 0,
+     "seller": "vimosoft",
+     "id": 952050883
+    }
+   ],
+   "results": 43
+  },
+  {
+   "phrase": "漢字 練習",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 30,
+   "maxNamed": 10717,
+   "second": 1009,
+   "topNamed": [
+    {
+     "name": "毎日漢字 - 漢検対策や日々の漢字練習に",
+     "ratings": 10717,
+     "price": 0,
+     "seller": "kenji uchi",
+     "id": 1369504477
+    },
+    {
+     "name": "レタースクール - 文字 練習 : ひらがな カタカナ 漢字",
+     "ratings": 1009,
+     "price": 0,
+     "seller": "Letterschool Enabling Learning B.V.",
+     "id": 1377671294
+    },
+    {
+     "name": "漢字練習",
+     "ratings": 894,
+     "price": 0,
+     "seller": "Fun & Cool Ventures K.K.",
+     "id": 1366085897
+    }
+   ],
+   "topAny": [
+    {
+     "name": "漢字検定・漢検漢字トレーニング",
+     "ratings": 149433,
+     "price": 0,
+     "seller": "StudySwitch, Inc.",
+     "id": 843003884
+    },
+    {
+     "name": "小学生ドリル放題 - 手書き漢字ドリルなどの勉強アプリ",
+     "ratings": 47050,
+     "price": 0,
+     "seller": "StudySwitch, Inc.",
+     "id": 492090392
+    }
+   ],
+   "results": 49
+  },
+  {
+   "phrase": "睡眠 記録",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 17,
+   "maxNamed": 12912,
+   "second": 4406,
+   "topNamed": [
+    {
+     "name": "Somnus/ソムナス-睡眠記録・いびき録音・目覚まし",
+     "ratings": 12912,
+     "price": 0,
+     "seller": "Somnus Inc.",
+     "id": 1352785781
+    },
+    {
+     "name": "Sleep Tracker: 睡眠記録・いびき録音・アラーム",
+     "ratings": 4406,
+     "price": 0,
+     "seller": "Leap Health Fitness Limited",
+     "id": 1551928101
+    },
+    {
+     "name": "睡眠｜眠りの記録と改善",
+     "ratings": 2487,
+     "price": 0,
+     "seller": "bondavi Inc.",
+     "id": 1531800310
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Sleep Meister - 睡眠サイクルアラームLite",
+     "ratings": 222398,
+     "price": 0,
+     "seller": "Naoya Araki",
+     "id": 599456380
+    },
+    {
+     "name": "Pokémon Sleep",
+     "ratings": 214774,
+     "price": 0,
+     "seller": "The Pokemon Company",
+     "id": 1579464667
+    }
+   ],
+   "results": 46
+  },
+  {
+   "phrase": "計算 ドリル",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 34,
+   "maxNamed": 12914,
+   "second": 4515,
+   "topNamed": [
+    {
+     "name": "小学生手書き計算ドリル",
+     "ratings": 12914,
+     "price": 0,
+     "seller": "StudySwitch, Inc.",
+     "id": 1581994395
+    },
+    {
+     "name": "さんすうアプリで計算ドリル - ハンター算数",
+     "ratings": 4515,
+     "price": 0,
+     "seller": "Kazue Kuga",
+     "id": 1596296620
+    },
+    {
+     "name": "小学1年生 楽しい計算ドリル - 算数勉強",
+     "ratings": 1456,
+     "price": 0,
+     "seller": "Junpei Shimotsu",
+     "id": 1101942935
+    }
+   ],
+   "topAny": [
+    {
+     "name": "小学生ドリル放題 - 手書き漢字ドリルなどの勉強アプリ",
+     "ratings": 47050,
+     "price": 0,
+     "seller": "StudySwitch, Inc.",
+     "id": 492090392
+    },
+    {
+     "name": "みんなの脳トレ〜脳年齢がわかる脳トレ",
+     "ratings": 18314,
+     "price": 0,
+     "seller": "DAI WEIJIE",
+     "id": 633246396
+    }
+   ],
+   "results": 48
+  },
+  {
+   "phrase": "証明写真 作成",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 15,
+   "maxNamed": 20968,
+   "second": 2766,
+   "topNamed": [
+    {
+     "name": "証明写真作成アプリ",
+     "ratings": 20968,
+     "price": 0,
+     "seller": "siranet GK",
+     "id": 1483868574
+    },
+    {
+     "name": "証明写真アプリ-AIが履歴書･パスポート･免許の写真を作成し",
+     "ratings": 2766,
+     "price": 0,
+     "seller": "WUXI YINMA TECHNOLOGY CO. LTD",
+     "id": 1626934418
+    },
+    {
+     "name": "証明写真つくり - AIで自宅作成、美肌加工、スーツ付け",
+     "ratings": 1542,
+     "price": 0,
+     "seller": "Tuan Huynh",
+     "id": 1592902232
+    }
+   ],
+   "topAny": [
+    {
+     "name": "BeautyPlus-写真加工、証明写真、自撮りカメラ",
+     "ratings": 395203,
+     "price": 0,
+     "seller": "PIXOCIAL TECHNOLOGY (SINGAPORE) PTE. LTD.",
+     "id": 622434129
+    },
+    {
+     "name": "履歴書カメラ",
+     "ratings": 142469,
+     "price": 0,
+     "seller": "Indeed Inc.",
+     "id": 919409463
+    }
+   ],
+   "results": 49
+  },
+  {
+   "phrase": "文字数 カウント",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 29,
+   "maxNamed": 23502,
+   "second": 16213,
+   "topNamed": [
+    {
+     "name": "文字数カウントメモ",
+     "ratings": 23502,
+     "price": 0,
+     "seller": "Miraku Inc.",
+     "id": 933469728
+    },
+    {
+     "name": "文字数メモ（文字数カウント付きメモ帳）",
+     "ratings": 16213,
+     "price": 0,
+     "seller": "DRIP PRODUCTS LIMITED LIABILITY CO.",
+     "id": 1234084203
+    },
+    {
+     "name": "メモ帳 BestNote フォルダや文字数カウントで人気",
+     "ratings": 15094,
+     "price": 0,
+     "seller": "Daikuzono Takuma",
+     "id": 1207183021
+    }
+   ],
+   "topAny": [
+    {
+     "name": "メモ帳 - シンプルなメモアプリ・ノート（めも帳のーと）",
+     "ratings": 180680,
+     "price": 0,
+     "seller": "Komorebi Inc.",
+     "id": 1004291915
+    },
+    {
+     "name": "Cahoメモ帳 かわいいノートアプリ、ロックで守るメモと日記",
+     "ratings": 36273,
+     "price": 0,
+     "seller": "LAN CHEN",
+     "id": 1512924174
+    }
+   ],
+   "results": 44
+  },
+  {
+   "phrase": "履歴書 作成",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 25,
+   "maxNamed": 34862,
+   "second": 11951,
+   "topNamed": [
+    {
+     "name": "履歴書作成（インディード）",
+     "ratings": 34862,
+     "price": 0,
+     "seller": "Indeed Inc.",
+     "id": 1484451230
+    },
+    {
+     "name": "履歴書作成",
+     "ratings": 11951,
+     "price": 0,
+     "seller": "WEBDIA INC.",
+     "id": 1628432896
+    },
+    {
+     "name": "履歴書作成 Yagish (ヤギッシュ)",
+     "ratings": 4684,
+     "price": 0,
+     "seller": "YAGISH CO., LTD.",
+     "id": 1618403233
+    }
+   ],
+   "topAny": [
+    {
+     "name": "バイト・アルバイト：バイト探しはバイトル-単発バイトの求人も",
+     "ratings": 267844,
+     "price": 0,
+     "seller": "dip co.ltd.",
+     "id": 387320095
+    },
+    {
+     "name": "転職・バイトはIndeed（インディード）",
+     "ratings": 157374,
+     "price": 0,
+     "seller": "Indeed Inc.",
+     "id": 309735670
+    }
+   ],
+   "results": 43
+  },
+  {
+   "phrase": "画像 文字 入れ",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 14,
+   "maxNamed": 112170,
+   "second": 6503,
+   "topNamed": [
+    {
+     "name": "写真文字入れ & 画像加工 - Perfect Image",
+     "ratings": 112170,
+     "price": 0,
+     "seller": "Tianjin Pixelwujie Technology Co., Ltd.",
+     "id": 464660903
+    },
+    {
+     "name": "画像文字入れ加工アプリ: ポスターとチラシの作成と写真編集",
+     "ratings": 6503,
+     "price": 0,
+     "seller": "Fitness Labs SRL",
+     "id": 1156396870
+    },
+    {
+     "name": "写真 文字入れ ビデオ 画像編集 コラージュ 加工アプリ",
+     "ratings": 4989,
+     "price": 0,
+     "seller": "Ancle Apps LTD",
+     "id": 1262728842
+    }
+   ],
+   "topAny": [
+    {
+     "name": "Canva(キャンバ): 画像・動画編集 & AIデザイン",
+     "ratings": 579026,
+     "price": 0,
+     "seller": "Canva Pty Ltd",
+     "id": 897446215
+    },
+    {
+     "name": "Picsart (ピクスアート) 写真加工&動画編集アプリ",
+     "ratings": 247207,
+     "price": 0,
+     "seller": "PicsArt, Inc.",
+     "id": 587366035
+    }
+   ],
+   "results": 44
+  },
+  {
+   "phrase": "着信音 作成",
+   "score": 10,
+   "verdict": "crowded",
+   "matched": 24,
+   "maxNamed": 186320,
+   "second": 11228,
+   "topNamed": [
+    {
+     "name": "着信音 - 着信音メーカー · 着信音作成",
+     "ratings": 186320,
+     "price": 0,
+     "seller": "迪刚 宋",
+     "id": 1450585366
+    },
+    {
+     "name": "着信音メーカー - 着信音・着うた作成",
+     "ratings": 11228,
+     "price": 0,
+     "seller": "Studio Zebra",
+     "id": 605125565
+    },
+    {
+     "name": "着メロ作成 ~ 着信音メーカー",
+     "ratings": 382,
+     "price": 0,
+     "seller": "OneCutOne Technology Co. Ltd.",
+     "id": 1498414598
+    }
+   ],
+   "topAny": [
+    {
+     "name": "着メロメーカー - 着メロ設定ソフトウェア",
+     "ratings": 30823,
+     "price": 0,
+     "seller": "Beijing Shangtang Technology Co., Ltd.",
+     "id": 1358107315
+    },
+    {
+     "name": "音楽編集アプリ - 着うた作成 ・音楽カット",
+     "ratings": 5357,
+     "price": 0,
+     "seller": "HappyTimes Tech Co., Ltd.",
+     "id": 1345937284
+    }
+   ],
+   "results": 47
+  },
+  {
+   "phrase": "請求書 作成",
+   "score": 8,
+   "verdict": "crowded",
+   "matched": 40,
+   "maxNamed": 15248,
+   "second": 6223,
+   "topNamed": [
+    {
+     "name": "請求書作成アプリ - Misoca",
+     "ratings": 15248,
+     "price": 0,
+     "seller": "YAYOI CO.,LTD.",
+     "id": 1026534800
+    },
+    {
+     "name": "請求書作成アプリ - ジムー：インボイス制度対応",
+     "ratings": 6223,
+     "price": 0,
+     "seller": "FandMnet Co.,Ltd.",
+     "id": 880562158
+    },
+    {
+     "name": "見積もり・請求書作成 Estilynx｜かんたん書類作成",
+     "ratings": 1058,
+     "price": 2500,
+     "seller": "Takayuki Okura",
+     "id": 1400019566
+    }
+   ],
+   "topAny": [
+    {
+     "name": "freee請求書",
+     "ratings": 3043,
+     "price": 0,
+     "seller": "freee k.k.",
+     "id": 6444396804
+    },
+    {
+     "name": "Square 請求書",
+     "ratings": 2431,
+     "price": 0,
+     "seller": "Block, Inc.",
+     "id": 1405254630
+    }
+   ],
+   "results": 50
+  }
+ ]
+}
