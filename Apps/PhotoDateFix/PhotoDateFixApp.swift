@@ -81,7 +81,7 @@ struct PhotoDateFixView: View {
                         Image(systemName: "calendar.badge.clock")
                             .font(.system(size: 44))
                             .foregroundStyle(Color.accentColor)
-                        Text("写真 日付 変更")
+                        Text("写真 日付 修正")
                             .font(.largeTitle.bold())
                             .multilineTextAlignment(.center)
                         Text("写真の撮影日（EXIF）をまとめて変更して、写真ライブラリに保存します。")
@@ -186,7 +186,7 @@ struct PhotoDateFixView: View {
             }
             .sheet(isPresented: $showPaywall) {
                 PaywallView(
-                    title: "写真 日付 変更 Pro",
+                    title: "写真 日付 修正 Pro",
                     features: [
                         "保存回数の制限なし",
                         "広告なし・端末内だけで処理",

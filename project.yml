@@ -246,7 +246,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.photodatefix
         PRODUCT_NAME: PhotoDateFix
-        INFOPLIST_KEY_CFBundleDisplayName: "写真 日付 変更"
+        INFOPLIST_KEY_CFBundleDisplayName: "写真 日付 修正"
         INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "写真の撮影日を変更して、写真ライブラリに保存するために使用します。"
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait

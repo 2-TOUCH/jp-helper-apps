@@ -18,7 +18,7 @@ struct PageNumbersView: View {
     @EnvironmentObject private var pro: ProStore
     @AppStorage("freeExportsUsed") private var freeExportsUsed = 0
 
-    @State private var source = PDFDocument?
+    @State private var source: PDFDocument?
     @State private var fileName = "document"
     @State private var startNumber = 1
     @State private var formatIndex = 0

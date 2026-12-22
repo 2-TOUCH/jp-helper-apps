@@ -185,6 +185,213 @@ no network calls except StoreKit, all processing on device.
 
 ---
 
+## 6. PDF 回転 - PDFRotate
+
+- Bundle ID: `com.twotouch.pdfrotate`
+- IAP: `com.twotouch.pdfrotate.pro`
+- App Store name: `PDF 回転`
+- Subtitle: `PDFを90度ずつ回転して保存`
+- Keywords: `PDF,回転,向き,90度,横向き,縦向き,回転保存,pdf,rotate,rotation,ページ,編集`
+- Promotional text: `ページごとに90度ずつ回転して、PDFの向きをすっきり整えて保存。処理はすべて端末内で完結します。`
+- Description (JP):
+
+  PDFの向きを、ページごとに回転して保存。
+  PDFを選んで、ページごとに「右に90°」「左に90°」を押すだけ。全ページまとめて回転することもできます。
+
+  ■ できること
+  ・ページごとに90度ずつ回転
+  ・全ページをまとめて回転
+  ・回転したPDFをファイルに保存
+  ・すべての処理を端末内で完結（アップロードなし）
+
+  ■ こんなときに
+  ・スキャンしたPDFが横向きになっていて読みにくいとき
+  ・送られてきた書類の向きを直してから保存したいとき
+
+  ■ 料金
+  無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。
+
+- English: Rotate PDF pages 90 degrees at a time (per page or all pages) and save. PDFKit only, on-device.
+- Screenshot 1 text overlay: `PDF 回転`
+- Review notes: Uses PDFKit page.rotation and dataRepresentation(); no network calls, no login.
+- Suggested price: ¥1,500 ($9.99)
+
+---
+
+## 7. PDF ページ番号 - PDFPageNumbers
+
+- Bundle ID: `com.twotouch.pdfpagenumbers`
+- IAP: `com.twotouch.pdfpagenumbers.pro`
+- App Store name: `PDF ページ番号`
+- Subtitle: `PDFに連番をまとめて追加`
+- Keywords: `PDF,ページ番号,番号,ページ,連番,フォント,挿入,追加,pdf,page,numbers,番号付け`
+- Promotional text: `PDFの全ページに連番をまとめて追加。開始番号・形式・位置を選んで、そのまま保存できます。`
+- Description (JP):
+
+  PDFにページ番号を、まとめて追加。
+  開始番号、表示形式（`1`／`1 / 5`／`- 1 -`）、位置（下中央・下右・上右）を選んで、全ページに連番を付けます。
+
+  ■ できること
+  ・全ページに連番のページ番号を追加
+  ・開始番号を自由に設定
+  ・3種類の形式と3種類の位置から選択
+  ・1ページ目のイメージで仕上がりを確認
+  ・番号付きのPDFをファイルに保存（端末内で完結）
+
+  ■ こんなときに
+  ・配布する資料にページ番号を付けたいとき
+  ・印刷前に書類のページ番号を整えたいとき
+
+  ■ 料金
+  無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。
+
+- English: Stamp sequential page numbers onto every page of a PDF (start number, format, position). PDFKit free-text annotations, on-device.
+- Screenshot 1 text overlay: `PDF ページ番号`
+- Review notes: Uses PDFKit PDFAnnotation(.freeText); no network calls, no login.
+- Suggested price: ¥1,500 ($9.99)
+
+---
+
+## 8. PDF 白黒 - PDFBlackWhite
+
+- Bundle ID: `com.twotouch.pdfblackwhite`
+- IAP: `com.twotouch.pdfblackwhite.pro`
+- App Store name: `PDF 白黒`
+- Subtitle: `カラーPDFを白黒グレースケールに`
+- Keywords: `PDF,白黒,グレースケール,モノクロ,印刷,節約,変換,カラー,pdf,grayscale,monochrome,印刷用`
+- Promotional text: `カラーPDFを白黒（グレースケール）に変換。印刷代やインク代の節約に役立ちます。`
+- Description (JP):
+
+  カラーPDFを、白黒（グレースケール）に変換。
+  PDFを選んでボタンを押すだけで、全ページを白黒に変換したPDFを作成します。
+
+  ■ できること
+  ・カラーPDFを白黒（グレースケール）に変換
+  ・1ページ目のプレビューで仕上がりを確認
+  ・変換したPDFをファイルに保存
+  ・すべての処理を端末内で完結（アップロードなし）
+
+  ■ こんなときに
+  ・カラーの書類をモノクロ印刷して印刷代を節約したいとき
+  ・配布用に白黒のPDFを作りたいとき
+
+  ■ ご注意
+  ・白黒変換では元のテキスト選択や検索はできなくなります（画像ベースのPDFになります）。
+  ・パスワード付きPDFは先にロックを解除してからご利用ください。
+
+  ■ 料金
+  無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。
+
+- English: Convert a color PDF to grayscale on device; preview first page, export a new PDF. Core Image CIColorControls saturation=0.
+- Screenshot 1 text overlay: `PDF 白黒`
+- Review notes: Renders pages with PDFKit, desaturates via Core Image, rebuilds a PDF of images. No network calls, no login.
+- Suggested price: ¥1,500 ($9.99)
+
+---
+
+## 9. 写真 日付 修正 - PhotoDateFix
+
+- Bundle ID: `com.twotouch.photodatefix`
+- IAP: `com.twotouch.photodatefix.pro`
+- App Store name: `写真 日付 修正`
+- Subtitle: `写真の撮影日をまとめて修正`
+- Keywords: `写真,日付,変更,撮影日,EXIF,修正,時刻,メタデータ,写真整理,photo,date,fix`
+- Promotional text: `写真の撮影日（EXIF）をまとめて変更して、写真ライブラリに保存。処理はすべて端末内で完結します。`
+- Description (JP):
+
+  写真の撮影日を、まとめて変更。
+  写真を選んで新しい日付と時刻を指定するだけ。撮影日（EXIF）を書き換えた写真を、新しい写真としてライブラリに保存します。
+
+  ■ できること
+  ・複数の写真をまとめて選択
+  ・新しい日付と時刻を指定して撮影日を変更
+  ・変更後の写真を写真ライブラリに保存
+  ・すべての処理を端末内で完結（アップロードなし）
+
+  ■ こんなときに
+  ・古い写真の撮影日が間違っていて、並び順を直したいとき
+  ・別の日付として整理したい写真があるとき
+
+  ■ ご注意
+  ・変更後の写真は新しい写真として追加されます。元の写真はそのまま残ります。
+  ・写真ライブラリへの追加の許可が必要です。
+
+  ■ 料金
+  無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。
+
+- English: Rewrite EXIF DateTimeOriginal/DateTime for selected photos via PHPicker + ImageIO CGImageDestination, save as new assets to Photos. On-device only.
+- Screenshot 1 text overlay: `写真 日付 修正`
+- Review notes: Uses PHPickerViewController, ImageIO metadata, PHPhotoLibrary addOnly authorization (NSPhotoLibraryAddUsageDescription). No network calls, no login.
+- Suggested price: ¥1,200 ($7.99)
+
+---
+
+## 10. 画像 左右反転 - ImageMirror
+
+- Bundle ID: `com.twotouch.imagemirror`
+- IAP: `com.twotouch.imagemirror.pro`
+- App Store name: `画像 左右反転`
+- Subtitle: `画像を左右（鏡）反転して保存`
+- Keywords: `画像,左右反転,反転,ミラー,鏡,反転画像,画像編集,png,image,mirror,flip,反転保存`
+- Promotional text: `画像を左右（鏡）反転してPNGで保存。プレビューで確認してから保存できます。`
+- Description (JP):
+
+  画像を左右（鏡）反転して保存。
+  画像を選んで、「元の画像」と「左右反転」を見比べながら反転してPNGで保存できます。
+
+  ■ できること
+  ・画像を左右（鏡）反転
+  ・元の画像と反転後のプレビューを切り替えて確認
+  ・反転した画像をPNGで保存
+  ・すべての処理を端末内で完結（アップロードなし）
+
+  ■ こんなときに
+  ・自撮り写真や文字入りの画像の向きを直したいとき
+  ・デザインや素材画像を左右反転して使いたいとき
+
+  ■ 料金
+  無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。
+
+- English: Horizontally mirror an image (switch preview original/mirrored) and export PNG. On-device.
+- Screenshot 1 text overlay: `画像 左右反転`
+- Review notes: UIGraphicsImageRenderer flip transform + pngData; no network calls, no login.
+- Suggested price: ¥1,200 ($7.99)
+
+---
+
+## 11. ピクセル 定規 - PixelRuler
+
+- Bundle ID: `com.twotouch.pixelruler`
+- IAP: `com.twotouch.pixelruler.pro`
+- App Store name: `ピクセル 定規`
+- Subtitle: `画面上の長さをピクセルで測る定規`
+- Keywords: `ピクセル,定規,ものさし,測定,画面,サイズ,計測,px,ruler,pixel,measure,長さ`
+- Promotional text: `画面の上で2つのハンドルをドラッグするだけで、長さをピクセル単位で測定できる定規アプリ。`
+- Description (JP):
+
+  画面の上の長さを、ピクセルで測れる定規。
+  画面の上端と左端に px 目盛りの定規を表示。2つのハンドルをドラッグして、2点間の長さをピクセルとポイントで表示します。
+
+  ■ できること
+  ・画面の上端・左端に px 目盛りの定規を表示
+  ・2つのハンドルをドラッグして距離を測定
+  ・測定値をピクセル（px）とポイント（pt）で表示
+  ・測定値をワンタップでコピー
+
+  ■ こんなときに
+  ・スクリーンショットやUIのパーツのサイズを確認したいとき
+  ・画像の要素の大きさを画面上で測りたいとき
+
+  ■ 料金
+  無料でお試しいただけます。コピー回数が2回目以降になる場合はPro（App内課金・買い切り）が必要です。
+
+- English: On-screen pixel ruler with px tick marks along the top/left edges and a draggable two-handle caliper; shows distance in px and pt; copies the reading.
+- Screenshot 1 text overlay: `ピクセル 定規`
+- Review notes: Pure SwiftUI Canvas + DragGesture + UIPasteboard; no network calls, no login.
+- Suggested price: ¥1,200 ($7.99)
+
+---
+
 ## Shared screenshot checklist (each app)
 
 1. Shot 1 — exact search phrase large (`PDF パスワード 解除`, `PDF ページ 削除`, `グリーンノイズ`, `webp JPG 変換`) with the main action visible.

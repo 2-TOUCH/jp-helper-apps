@@ -1,6 +1,6 @@
 # JP Helper Apps
 
-Four tiny iOS 17 SwiftUI apps for the Japanese App Store gaps found on 2026-12-22:
+Tiny iOS 17 SwiftUI apps for Japanese App Store keyword gaps (first batch 2026-12-22, second batch same day):
 
 | Target | App Store name | Gap measured (JP store) | Core |
 |---|---|---|---|
@@ -8,6 +8,12 @@ Four tiny iOS 17 SwiftUI apps for the Japanese App Store gaps found on 2026-12-2
 | `PDFPageRemover` | PDF ページ 削除 | 6 apps, top 38 ratings | PDFKit remove/reorder pages |
 | `GreenNoise` | グリーンノイズ | 2 apps, 0 ratings (US top 17,986) | AVAudioEngine green-noise synth |
 | `WebPToJPG` | webp JPG 変換 | 2 apps, 0 ratings | `UIImage` → `jpegData` |
+| `PDFRotate` | PDF 回転 | JP: 0 apps | PDFKit page rotation |
+| `PDFPageNumbers` | PDF ページ番号 | JP: 2 apps, top 1 rating | PDFKit free-text annotations |
+| `PDFBlackWhite` | PDF 白黒 | JP: 0 apps | render + Core Image grayscale |
+| `PhotoDateFix` | 写真 日付 修正 | JP: 2 apps, both 0 ratings | PHPicker + ImageIO EXIF + Photos add |
+| `ImageMirror` | 画像 左右反転 | JP: 0 apps | UIGraphicsImageRenderer flip → PNG |
+| `PixelRuler` | ピクセル 定規 | JP: 0 apps | SwiftUI Canvas ruler + caliper |
 
 Each app is one keyword named exactly after the search phrase; first screen shows
 that phrase as a large title (Steve Young method: name + first screenshot).
@@ -15,7 +21,7 @@ that phrase as a large title (Steve Young method: name + first screenshot).
 ## Layout
 
 ```
-project.yml              XcodeGen spec for the 4 targets
+project.yml              XcodeGen spec for all targets
 Shared/                  ProStore (StoreKit 2 non-consumable), PaywallView, DataFileDocument
 Apps/PDFPassUnlock/      PDFPassUnlockApp.swift
 Apps/PDFPageRemover/     PDFPageRemoverApp.swift
