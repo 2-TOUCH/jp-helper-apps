@@ -57,6 +57,54 @@ schemes:
       config: Debug
     archive:
       config: Release
+  PDFRotate:
+    build:
+      targets:
+        PDFRotate: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+  PDFPageNumbers:
+    build:
+      targets:
+        PDFPageNumbers: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+  PDFBlackWhite:
+    build:
+      targets:
+        PDFBlackWhite: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+  PhotoDateFix:
+    build:
+      targets:
+        PhotoDateFix: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+  ImageMirror:
+    build:
+      targets:
+        ImageMirror: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+  PixelRuler:
+    build:
+      targets:
+        PixelRuler: all
+    run:
+      config: Debug
+    archive:
+      config: Release
 
 targets:
   PDFPassUnlock:
@@ -135,6 +183,103 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.jpegpdfconvert
         PRODUCT_NAME: JPEGToPDF
         INFOPLIST_KEY_CFBundleDisplayName: "JPEG PDF 変換"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+
+  PDFRotate:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/PDFRotate
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.pdfrotate
+        PRODUCT_NAME: PDFRotate
+        INFOPLIST_KEY_CFBundleDisplayName: "PDF 回転"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+
+  PDFPageNumbers:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/PDFPageNumbers
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.pdfpagenumbers
+        PRODUCT_NAME: PDFPageNumbers
+        INFOPLIST_KEY_CFBundleDisplayName: "PDF ページ番号"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+
+  PDFBlackWhite:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/PDFBlackWhite
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.pdfblackwhite
+        PRODUCT_NAME: PDFBlackWhite
+        INFOPLIST_KEY_CFBundleDisplayName: "PDF 白黒"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+
+  PhotoDateFix:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/PhotoDateFix
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.photodatefix
+        PRODUCT_NAME: PhotoDateFix
+        INFOPLIST_KEY_CFBundleDisplayName: "写真 日付 変更"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "写真の撮影日を変更して、写真ライブラリに保存するために使用します。"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+
+  ImageMirror:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/ImageMirror
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.imagemirror
+        PRODUCT_NAME: ImageMirror
+        INFOPLIST_KEY_CFBundleDisplayName: "画像 左右反転"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+
+  PixelRuler:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/PixelRuler
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.pixelruler
+        PRODUCT_NAME: PixelRuler
+        INFOPLIST_KEY_CFBundleDisplayName: "ピクセル 定規"
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
