@@ -152,6 +152,39 @@ no network calls except StoreKit, all processing on device.
 
 ---
 
+## 5. JPEG PDF 変換 — JPEGToPDF
+
+- Bundle ID: `com.twotouch.jpegpdfconvert`
+- IAP: `com.twotouch.jpegpdfconvert.pro`
+- App Store name: `JPEG PDF 変換`
+- Subtitle: `JPEG画像をまとめてPDFに変換・保存`
+- Keywords: `JPEG,PDF,変換,JPG,画像,画像変換,pdf,jpeg,convert,image,保存,書類`
+- Promotional text: `JPEG画像を選んでまとめるだけで、PDFを一発作成。処理はすべて端末内で完結します。`
+- Description (JP):
+
+  JPEG画像を、かんたんPDFに。
+  複数のJPEG画像を選んで、順番どおりに1つのPDFへまとめるシンプルな変換ツールです。
+
+  ■ できること
+  ・複数のJPEG/PNG画像を1つのPDFに変換
+  ・画像の追加・削除・順番の確認
+  ・作成したPDFをファイルに保存
+  ・すべての処理を端末内で完結（アップロードなし）
+
+  ■ こんなときに
+  ・撮った写真やスクリーンショットを、1つのPDFにまとめて送りたいとき
+  ・レシートや書類のJPEGをPDFに変換したいとき
+
+  ■ 料金
+  無料でお試しいただけます。2回目以降の保存にはPro（App内課金・買い切り）が必要です。
+
+- English: Combine JPEG/PNG images into a single PDF on device, reorder/remove images, save via Files. No uploads.
+- Screenshot 1 text overlay: `JPEG PDF 変換`
+- Review notes: PDFKit only (`PDFPage(image:)`), files stay on device.
+- Suggested price: ¥1,500
+
+---
+
 ## Shared screenshot checklist (each app)
 
 1. Shot 1 — exact search phrase large (`PDF パスワード 解除`, `PDF ページ 削除`, `グリーンノイズ`, `webp JPG 変換`) with the main action visible.

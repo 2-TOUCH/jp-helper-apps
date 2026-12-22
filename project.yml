@@ -49,6 +49,14 @@ schemes:
       config: Debug
     archive:
       config: Release
+  JPEGToPDF:
+    build:
+      targets:
+        JPEGToPDF: all
+    run:
+      config: Debug
+    archive:
+      config: Release
 
 targets:
   PDFPassUnlock:
@@ -111,6 +119,22 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.webptojpg
         PRODUCT_NAME: WebPToJPG
         INFOPLIST_KEY_CFBundleDisplayName: "webp JPG 変換"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+
+  JPEGToPDF:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/JPEGToPDF
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.jpegpdfconvert
+        PRODUCT_NAME: JPEGToPDF
+        INFOPLIST_KEY_CFBundleDisplayName: "JPEG PDF 変換"
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
