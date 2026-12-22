@@ -105,6 +105,14 @@ schemes:
       config: Debug
     archive:
       config: Release
+  Teleprompter:
+    build:
+      targets:
+        Teleprompter: all
+    run:
+      config: Debug
+    archive:
+      config: Release
 
 targets:
   PDFPassUnlock:
@@ -284,3 +292,23 @@ targets:
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+
+  Teleprompter:
+    type: application
+    platform: iOS
+    sources:
+      - path: Shared
+      - path: Apps/Teleprompter
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.twotouch.teleprompter
+        PRODUCT_NAME: Teleprompter
+        INFOPLIST_KEY_CFBundleDisplayName: "テレプロンプター 原稿"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.productivity
+        INFOPLIST_KEY_NSCameraUsageDescription: "セルフィー録画（カメラに映る自分と原稿を同時に表示）に使用します。"
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "音声追従（声に合わせたスクロール）と動画の録音に使用します。"
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: "音声追従（声に合わせたスクロール）のために音声認識を使用します。"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "録画した動画を写真ライブラリに保存するために使用します。"
