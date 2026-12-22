@@ -1,4 +1,5 @@
 import Foundation
+import SwiftUI
 import AVFoundation
 import UIKit
 
@@ -74,7 +75,8 @@ final class CameraController: NSObject, ObservableObject, AVCaptureFileOutputRec
         recordingURL = nil
         isRecording = true
         queue.async { [weak self] in
-            self?.movieOutput.startRecording(to: url, recordingDelegate: self)
+            guard let self else { return }
+            self.movieOutput.startRecording(to: url, recordingDelegate: self)
         }
     }
 
@@ -95,8 +97,8 @@ final class CameraController: NSObject, ObservableObject, AVCaptureFileOutputRec
             }
             if device.isExposurePointOfInterestSupported {
                 device.exposurePointOfInterest = devicePoint
-                if device.isExposureModeSupported(.autoExposure) {
-                    device.exposureMode = .autoExposure
+                if device.isExposureModeSupported(.autoExpose) {
+                    device.exposureMode = .autoExpose
                 }
             }
             device.unlockForConfiguration()
