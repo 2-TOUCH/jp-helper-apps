@@ -139,6 +139,10 @@ struct PageRemoverView: View {
                     .font(.headline)
                     .lineLimit(1)
                 Spacer()
+                Button("別のPDFを選ぶ") {
+                    showPicker = true
+                }
+                .font(.footnote)
                 Text("\(doc.pageCount)ページ")
                     .font(.footnote)
                     .foregroundStyle(.secondary)
