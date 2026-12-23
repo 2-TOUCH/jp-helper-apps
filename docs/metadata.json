@@ -94,5 +94,21 @@
     "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
     "copyright": "2026 Ulysses Morgan",
     "notes": "On-device speech recognition (SFSpeechRecognizer ja-JP, requiresOnDeviceRecognition when available), AVCaptureSession front-camera recording, PHPhotoLibrary addOnly. No login, no network calls, scripts stored locally."
+  },
+  "6850912969": {
+    "promotionalText": "全角と半角をワンタップで変換。英数字・記号・カナに対応し、処理はすべて端末内で完結します。",
+    "description": "全角と半角を、ワンタップで変換。\n入力欄に文字を入れて「全角 → 半角」「半角 → 全角」を選ぶだけ。結果はコピー・共有して、そのまま使えます。\n\n■ できること\n・全角 → 半角、半角 → 全角の変換を切り替え\n・全角英数字・記号・スペース ↔ 半角英数字・記号・スペース\n・全角カナ ↔ 半角カナ（濁点・半濁点の合成にも対応）\n・貼り付け・コピー・共有・クリア\n・文字数の確認（変換前 → 変換後）\n・すべての処理を端末内で完結（アップロードなし）\n\n■ こんなときに\n・全角と半角が混ざった書類やフォームの文字を整えたいとき\n・古いシステムの半角カナを、読みやすい全角カナに直したいとき\n・入力条件に合わせて、半角英数字にそろえたいとき\n\n■ 料金\n無料でお試しいただけます。2回目以降のコピー・共有にはPro（App内課金・買い切り）が必要です。",
+    "keywords": "全角,半角,変換,全角半角,半角カナ,全角カナ,文字変換,英数字,記号,zenkaku,hankaku,convert",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "SwiftUI text transform via String.applyingTransform(.fullwidthToHalfwidth, reverse:); no network calls, no login."
+  },
+  "6850913174": {
+    "promotionalText": "曲に合わせて一定の間隔でタップするだけ。手元でテンポ（BPM）を測れます。",
+    "description": "曲のテンポを、タップで測定。\n音楽に合わせて画面を一定の間隔でタップするだけで、テンポ（BPM）を表示します。楽器の練習にも、DJの選曲にも。\n\n■ できること\n・タップでテンポ（BPM）を測定（小数第1位まで表示）\n・平均間隔（秒）とタップ回数を表示\n・3秒以上間隔が空くと自動で最初から数え直し\n・測定結果を記録として保存（最新20件）\n・タップのたびに触覚フィードバック\n・すべての処理を端末内で完結（アップロードなし）\n\n■ こんなときに\n・好きな曲のテンポを調べたいとき\n・楽器の練習で、曲に合わせた速さを確認したいとき\n・DJや動画編集で、BPMの目安を知りたいとき\n\n■ 料金\n無料でお試しいただけます。2回目以降の記録の保存にはPro（App内課金・買い切り）が必要です。",
+    "keywords": "テンポ,BPM,測定,曲,タップ,メトロノーム,音楽,リズム,拍子,tempo,beat,tap",
+    "supportUrl": "https://2-touch.github.io/jp-helper-apps/support.html",
+    "copyright": "2026 Ulysses Morgan",
+    "notes": "Pure SwiftUI tap timing + UIImpactFeedbackGenerator + local UserDefaults history; no network calls, no login."
   }
 }
