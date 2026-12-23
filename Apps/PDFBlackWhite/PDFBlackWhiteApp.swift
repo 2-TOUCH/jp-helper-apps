@@ -222,7 +222,7 @@ struct BlackWhiteView: View {
         guard let filter = CIFilter(name: "CIColorControls") else { return image }
         filter.setValue(ci, forKey: kCIInputImageKey)
         filter.setValue(0.0, forKey: kCIInputSaturationKey)
-        filter.setValue(0.05, forKey: kCIInputContrastKey)
+        filter.setValue(1.0, forKey: kCIInputContrastKey)
         guard let output = filter.outputImage else { return image }
         let context = CIContext()
         guard let cg = context.createCGImage(output, from: ci.extent) else { return image }
